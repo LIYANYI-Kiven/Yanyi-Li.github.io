@@ -52,6 +52,10 @@ This is an evolving research framework; individual components are at different s
 - **Rice & Crop Research Resource Catalogue:** 532 entries.
 - **ICML Papers & Abstracts:** 9,882 official PMLR records from ICML 2025–2026.
 
+## Working doctoral research theme
+
+Computational discovery and experimental validation of plant protein glycosylation-mediated stress-resistance mechanisms, using rice and Arabidopsis. This is a working research title, not a finalized dissertation title.
+
 ## Education
 
 - **2025.09–Present:** Ph.D. Candidate in Genetics, University of Chinese Academy of Sciences; Institute of Genetics and Developmental Biology, Chinese Academy of Sciences · Yazhou Bay National Laboratory. Supervisors: Professor Jiayang Li and Professor Xilong Li.

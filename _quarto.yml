@@ -5,12 +5,10 @@ project:
 website:
   title: "Li Yanyi"
   site-url: "https://liyanyi-kiven.github.io/Yanyi-Li.github.io/"
-  description: "Academic homepage of Li Yanyi, Ph.D. candidate in Genetics."
+  description: "Academic portfolio of Li Yanyi, Ph.D. candidate in Genetics."
   favicon: images/site-logo.png
   repo-url: "https://github.com/LIYANYI-Kiven/Yanyi-Li.github.io"
   navbar:
-    background: "#ffffff"
-    foreground: "#222222"
     search: false
     right:
       - text: "Home"
@@ -19,12 +17,16 @@ website:
         href: index.qmd#research
       - text: "Projects"
         href: index.qmd#projects
+      - text: "Journey"
+        href: index.qmd#journey
       - text: "Blog"
         href: blog/
+      - text: "Research outputs"
+        href: publications.qmd
       - text: "中文"
         href: Chinese.qmd
-      - text: "CV"
-        href: CV.pdf
+      - text: "Academic CV"
+        href: CV.md
 
 format:
   html:

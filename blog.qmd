@@ -4,18 +4,14 @@ title: "Research Blog"
 
 # Research notes, methods & ideas
 
-A working notebook on plant protein glycosylation, plant stress biology, structural bioinformatics, computational methods and AI for life-science research.
+A research notebook on plant protein glycosylation, plant stress biology, structural bioinformatics, computational workflows and AI-assisted research.
 
-[Open the published blog](https://liyanyi-kiven.github.io/Yanyi-Li.github.io/blog/)
+## Research topics
 
-## Topics
+- Plant protein glycosylation and O-glycosylation
+- Plant stress biology and post-translational regulation
+- Protein structural bioinformatics and interaction analysis
+- Biological data resources and evidence-grounded knowledge systems
+- Reproducible computational workflows and AI for science
 
-- Plant protein glycosylation
-- Plant stress biology
-- Structural bioinformatics
-- Protein modeling
-- Literature notes
-- AI for science
-- Research tools
-
-The blog is maintained as a place for carefully checked notes and reproducible workflows. Scientific claims will be distinguished from hypotheses and computational predictions.
+Articles are added after their scientific details and references have been checked. The blog distinguishes published results from computational predictions, ongoing work and personal hypotheses.

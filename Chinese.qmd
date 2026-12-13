@@ -8,30 +8,43 @@ title: "李彦诒"
 
 中国科学院遗传与发育生物学研究所 · 崖州湾国家实验室
 
-研究聚焦植物蛋白质糖基化及其他翻译后修饰，关注蛋白质水平调控在植物逆境响应中的潜在作用。研究工作结合文献证据整理、生物信息学、蛋白质结构分析与计算建模，以水稻为主要研究体系。
+研究聚焦植物蛋白质糖基化及其他翻译后修饰，关注蛋白质水平调控在植物逆境响应中的潜在作用。研究工作结合证据驱动的数据整理、计算预测、跨物种蛋白质结构分析与科研知识系统建设，以水稻为主要研究体系，并以拟南芥等植物开展比较研究。
 
-- [个人博客](blog/)
-- [个人简历](CV.pdf)
+- [科研博客](blog/)
+- [学术简历](CV.html)
 - [学术邮箱](mailto:liyanyi25@mails.ucas.ac.cn)
 - [GitHub](https://github.com/LIYANYI-Kiven)
 
 ## 研究方向
 
-1. 植物蛋白质糖基化
-2. 植物逆境响应
-3. 蛋白质结构生物信息学
-4. 计算建模与知识资源
+1. 植物蛋白质糖基化与糖蛋白质组学
+2. 小样本条件下的 O-糖基化预测
+3. 植物逆境生物学与翻译后修饰调控
+4. 跨物种结构生物信息学与蛋白质互作
+5. 生物学数据资源与证据型知识系统
+
+## 研究框架
+
+证据整理 → 计算预测与候选筛选 → 蛋白质结构分析 → 实验评估。
+
+这是持续完善中的研究框架，各环节处于不同的研究阶段。
 
 ## 科研项目
 
-- **PlantGlycoDB-Web** — 植物蛋白质糖基化数据资源（私有项目，开发中）。
-- **PlantGlyco-Evidence-RAG** — 面向植物糖基化文献的证据检索与问答系统（私有项目，开发中）。
-- [plant2human](https://github.com/LIYANYI-Kiven/plant2human) — 跨物种蛋白质结构搜索。
-- [pymol-interface-figure](https://github.com/LIYANYI-Kiven/pymol-interface-figure) — 蛋白质互作界面可视化。
-- [rice-resource](https://github.com/LIYANYI-Kiven/rice-resource) — 水稻与植物研究资源。
-- [ICML-Papers-2025-2026](https://github.com/LIYANYI-Kiven/ICML-Papers-2025-2026) — ICML 论文摘要与参考资料。
+- **PlantGlycoDB** — 植物蛋白质糖基化数据库，开发中，包含序列检索、三维结构可视化、蛋白质互作网络分析和蛋白比较。
+- **PlantGlyco Evidence RAG** — 面向植物糖基化文献的证据检索与知识问答系统（私有项目，开发中）。
+- [水稻与作物科研资源目录](https://github.com/LIYANYI-Kiven/rice-resource) — 公开整理 532 条数据集、数据库、工具和平台资源。
+- [PyMOL Interface Figure](https://github.com/LIYANYI-Kiven/pymol-interface-figure) — 蛋白质互作可视化与接触审查开源框架。
+- [plant2human](https://github.com/LIYANYI-Kiven/plant2human) — 基于上游开源项目适配的跨物种蛋白质结构相似性搜索工作流。
+- [PubMed AI](https://github.com/LIYANYI-Kiven/pubmed_AI) — 文献检索与 AI 辅助摘要筛选工具。
+- [ICML Papers & Abstracts 2025–2026](https://github.com/LIYANYI-Kiven/ICML-Papers-2025-2026) — 官方 PMLR 论文元数据与摘要整理项目。
 
 ## 教育经历
 
-- **2025.09–至今：** 中国科学院大学遗传学博士研究生；中国科学院遗传与发育生物学研究所 · 崖州湾国家实验室。导师：李家洋、李锡龙。
+- **2025.09–至今：** 中国科学院大学遗传学博士研究生；中国科学院遗传与发育生物学研究所 · 崖州湾国家实验室。导师：李家洋研究员、李锡龙研究员。
+- **2025 年：** 获得推荐免试博士研究生入学资格。
 - **2021.09–2025.06：** 郑州大学生命科学学院，理学学士。
+
+## 方法与技术兴趣
+
+文献检索与证据整理、生物学数据组织、蛋白质序列与结构比较、结构相似性搜索、蛋白质互作界面分析、PyMOL 可视化、检索增强知识系统及可复现计算工作流。

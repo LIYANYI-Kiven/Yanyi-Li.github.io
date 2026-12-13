@@ -2,58 +2,36 @@
 title: "李彦诒"
 ---
 
-<div class="eyebrow">ACADEMIC PROFILE · 2026</div>
-
 # 李彦诒
 
 **中国科学院大学 · 遗传学博士研究生**
 
 中国科学院遗传与发育生物学研究所 · 崖州湾国家实验室
 
-关注植物蛋白质糖基化及其他翻译后修饰，探索蛋白质水平调控在植物逆境响应中的作用。研究结合实验文献证据、生物信息学、蛋白质结构分析与计算建模。
+研究聚焦植物蛋白质糖基化及其他翻译后修饰，关注蛋白质水平调控在植物逆境响应中的潜在作用。研究工作结合文献证据整理、生物信息学、蛋白质结构分析与计算建模，以水稻为主要研究体系。
 
-[学术邮箱](mailto:liyanyi25@mails.ucas.ac.cn) · [GitHub](https://github.com/LIYANYI-Kiven) · [简历](CV.pdf) · [English](index.qmd)
+- [个人博客](blog/)
+- [个人简历](CV.pdf)
+- [学术邮箱](mailto:liyanyi25@mails.ucas.ac.cn)
+- [GitHub](https://github.com/LIYANYI-Kiven)
 
-## 研究方向 {#research}
+## 研究方向
 
-::: {.research-grid}
+1. 植物蛋白质糖基化
+2. 植物逆境响应
+3. 蛋白质结构生物信息学
+4. 计算建模与知识资源
 
-::: {.research-item}
-### 植物蛋白质糖基化
-整理和分析植物蛋白质糖基化位点、糖链结构、实验条件及其原始文献证据。
-:::
+## 科研项目
 
-::: {.research-item}
-### 植物逆境响应
-以水稻为主要研究体系，探索蛋白质水平调控在植物环境胁迫响应中的作用。
-:::
+- **PlantGlycoDB-Web** — 植物蛋白质糖基化数据资源（私有项目，开发中）。
+- **PlantGlyco-Evidence-RAG** — 面向植物糖基化文献的证据检索与问答系统（私有项目，开发中）。
+- [plant2human](https://github.com/LIYANYI-Kiven/plant2human) — 跨物种蛋白质结构搜索。
+- [pymol-interface-figure](https://github.com/LIYANYI-Kiven/pymol-interface-figure) — 蛋白质互作界面可视化。
+- [rice-resource](https://github.com/LIYANYI-Kiven/rice-resource) — 水稻与植物研究资源。
+- [ICML-Papers-2025-2026](https://github.com/LIYANYI-Kiven/ICML-Papers-2025-2026) — ICML 论文摘要与参考资料。
 
-::: {.research-item}
-### 蛋白质结构生物信息学
-开展跨物种结构比较、候选蛋白识别及蛋白质互作界面分析。
-:::
+## 教育经历
 
-::: {.research-item}
-### 计算建模与知识资源
-探索蛋白质修饰预测模型，以及面向生命科学文献和证据组织的计算工具。
-:::
-
-:::
-
-## 科研项目 {#projects}
-
-- **PlantGlycoDB-Web** — 植物蛋白质糖基化数据资源与数据库网站。（私有项目仓库）
-- **PlantGlyco-Evidence-RAG** — 面向植物糖基化研究的文献证据检索与问答系统。（私有项目仓库）
-- **plant2human** — 跨物种蛋白质结构搜索与候选同源蛋白识别工作流。[项目仓库](https://github.com/LIYANYI-Kiven/plant2human)
-- **pymol-interface-figure** — 蛋白质互作界面与关键残基可视化流程。[项目仓库](https://github.com/LIYANYI-Kiven/pymol-interface-figure)
-- **rice-resource** — 水稻遗传学与植物研究相关资源整理。[项目仓库](https://github.com/LIYANYI-Kiven/rice-resource)
-- **ICML-Papers-2025-2026** — 机器学习领域论文与摘要的整理和检索。[项目仓库](https://github.com/LIYANYI-Kiven/ICML-Papers-2025-2026)
-
-## 教育经历 {#education}
-
-- **2025.09 — 至今** · 中国科学院大学遗传学博士研究生；中国科学院遗传与发育生物学研究所 · 崖州湾国家实验室。
-- **2021.09 — 2025.06** · 郑州大学生命科学学院 · 理学学士。
-
-## 联系方式
-
-[学术邮箱](mailto:liyanyi25@mails.ucas.ac.cn) · [GitHub](https://github.com/LIYANYI-Kiven)
+- **2025.09–至今：** 中国科学院大学遗传学博士研究生；中国科学院遗传与发育生物学研究所 · 崖州湾国家实验室。导师：李家洋、李锡龙。
+- **2021.09–2025.06：** 郑州大学生命科学学院，理学学士。

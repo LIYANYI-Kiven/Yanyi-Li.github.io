@@ -56,7 +56,7 @@ My research focuses on plant protein glycosylation and other post-translational 
 
 ## Methods & technical interests
 
-Literature retrieval and evidence curation; biological data organization; protein sequence and structure comparison; structural similarity search; protein interaction interface analysis; PyMOL-based visualization; retrieval-augmented knowledge systems; reproducible computational workflows.
+Literature retrieval and evidence curation; biological data organization; protein sequence and structure comparison; structural similarity search; Foldseek structural similarity search; AlphaFold 3 structure prediction; residue-level WRKY-complex interface analysis; PyMOL visualization; ZDOCK glycopeptide docking; molecular dynamics; SQL and vector/graph/tree retrieval; reproducible Python workflows.
 
 ## Publications
 

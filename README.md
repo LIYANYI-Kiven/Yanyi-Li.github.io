@@ -28,7 +28,7 @@ Plant protein glycosylation and other post-translational modifications; O-glycos
 | PlantGlyco Evidence RAG | Entity resolution, SQL lookup, vector/graph/tree retrieval, evidence review and DSH/MCP integration | Private, in development |
 | Plant GH–glycopeptide docking screen | 430 plant GH structures and 2,152 ZDOCK runs against an O-GlcNAc glycopeptide ligand | Private archive |
 | Rice & Crop Research Resource Catalogue | 532 entries: 454 datasets, 55 databases, 21 tools, 2 platforms/standards | Public |
-| PyMOL Interface Figure | Protein-interface visualization, residue annotation and contact/bond auditing | Public |
+| PyMOL Interface Figure | Protein-interface visualization with 12 style presets, seven interaction classes, independent bond audits, 40 tests and PNG/TIFF/PDF/SVG export | Public |
 | plant2human | Foldseek-based cross-species structure search workflow adaptation; upstream attribution retained | Public fork |
 | PubMed AI | PubMed, Crossref and LitSense retrieval with AI-assisted screening | Public |
 | ICML Papers & Abstracts 2025–2026 | 9,882 official PMLR main-conference records and abstracts | Public |

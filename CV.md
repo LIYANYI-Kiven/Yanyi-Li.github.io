@@ -20,7 +20,13 @@ My research focuses on plant protein glycosylation and other post-translational 
 
 - **2025.09–Present:** Ph.D. Candidate in Genetics, University of Chinese Academy of Sciences; Institute of Genetics and Developmental Biology, Chinese Academy of Sciences · Yazhou Bay National Laboratory. Supervisors: Professor Jiayang Li and Professor Xilong Li.
 - **2025:** Obtained recommendation-based admission (推免) to doctoral study.
+- **2025:** University-level Outstanding Undergraduate Thesis, Zhengzhou University — “Integration and analysis of post-translational modifications associated with plant abiotic stress responses” (supervisor: Cheng Han).
 - **2021.09–2025.06:** B.Sc., School of Life Sciences, Zhengzhou University.
+
+## Honors & intellectual property
+
+- **2024:** Third Prize, Innovation & Entrepreneurship category, 9th National College Student Life Science Competition (team award).
+- **2024:** Co-inventor, utility model patent CN221082447U, “Experimental Snail Rearing Box” (一种实验用蜗牛培养箱), granted and published 7 June 2024.
 
 ## Research interests
 
@@ -38,7 +44,15 @@ My research focuses on plant protein glycosylation and other post-translational 
 - **PyMOL Interface Figure:** Open-source framework for protein interaction visualization and contact auditing.
 - **plant2human:** Adapted workflow for cross-species protein structural similarity search, based on an upstream open-source project.
 - **PubMed AI:** Literature retrieval and AI-assisted abstract screening workflow.
-- **ICML Papers & Abstracts 2025–2026:** Initial collection of 9,882 official proceedings records and abstracts.
+- **ICML Papers & Abstracts 2025–2026:** Initial collection of 9,882 official PMLR main-conference records and abstracts (3,330 ICML 2025; 6,552 ICML 2026).
+- **Plant GH–glycopeptide docking screen:** Private archive of 2,152 ZDOCK runs across 430 plant GH structures, including holo/apo comparisons.
+- **Glycosyltransferase engineering:** Computational exploration of mutation prioritization for altered glycan-substrate recognition while retaining enzyme activity.
+
+## Research systems & data scale
+
+- **PlantGlycoDB:** repository snapshot includes 30,926 protein records, 31,601 evidence records, 20,193 3D structure files and 21,541 PPI network records.
+- **Rice & Crop Research Resource Catalogue:** 532 entries: 454 datasets, 55 databases, 21 tools and 2 platforms/standards.
+- **ICML corpus:** 9,882 official PMLR main-conference records from 2025–2026.
 
 ## Methods & technical interests
 
@@ -46,4 +60,4 @@ Literature retrieval and evidence curation; biological data organization; protei
 
 ## Publications
 
-Peer-reviewed publications and preprints will be added when their bibliographic records are publicly available. Ongoing research is not presented as a published result.
+Bibliographic records will be listed after author identity, author order and publication details have been verified. Ongoing research is not presented as published work.

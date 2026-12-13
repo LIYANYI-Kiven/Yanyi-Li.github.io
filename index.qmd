@@ -42,10 +42,11 @@ Protein modification prediction and computational tools for organizing biologica
 
 ## Selected projects {#projects}
 
-- **PlantGlycoDB-Web** — A web-based resource for plant protein glycosylation data. [Repository](https://github.com/LIYANYI-Kiven/PlantGlycoDB-Web)
-- **PlantGlyco-Evidence-RAG** — Evidence retrieval and question answering for plant glycosylation literature. [Repository](https://github.com/LIYANYI-Kiven/PlantGlyco-Evidence-RAG)
+- **PlantGlycoDB-Web** — A web-based resource for plant protein glycosylation data. (private repository)
+- **PlantGlyco-Evidence-RAG** — Evidence retrieval and question answering for plant glycosylation literature. (private repository)
 - **plant2human** — A cross-species protein structural search and candidate identification workflow. [Repository](https://github.com/LIYANYI-Kiven/plant2human)
 - **pymol-interface-figure** — Visualization workflows for protein interaction interfaces and key residues. [Repository](https://github.com/LIYANYI-Kiven/pymol-interface-figure)
+- **rice-resource** — A collection of resources for rice genetics and plant research. [Repository](https://github.com/LIYANYI-Kiven/rice-resource)
 - **ICML-Papers-2025-2026** — A curated collection of machine learning papers and abstracts. [Repository](https://github.com/LIYANYI-Kiven/ICML-Papers-2025-2026)
 
 ## Education {#education}

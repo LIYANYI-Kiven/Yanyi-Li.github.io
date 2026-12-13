@@ -27,6 +27,8 @@ website:
         href: Chinese.qmd
       - text: "Academic CV"
         href: CV.md
+      - text: "中文简历"
+        href: CV-zh.qmd
 
 format:
   html:

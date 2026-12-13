@@ -2,43 +2,57 @@
 title: "Li Yanyi"
 ---
 
-::: {.profile}
-![](images/lianyujun_2025.png){.profile-photo}
+<div class="eyebrow">ACADEMIC PROFILE · 2026</div>
 
-::: {.profile-content}
 # Li Yanyi
 
-<p class="profile-position">Ph.D. Candidate in Genetics, University of Chinese Academy of Sciences</p>
+**Ph.D. Candidate in Genetics · University of Chinese Academy of Sciences**
 
-<p class="profile-affiliation">Institute of Genetics and Developmental Biology, Chinese Academy of Sciences · Yazhou Bay National Laboratory</p>
+Institute of Genetics and Developmental Biology, Chinese Academy of Sciences · Yazhou Bay National Laboratory
 
-My research interests include plant protein glycosylation, post-translational modifications, and their roles in plant stress responses. I use literature-based evidence curation, bioinformatics, protein structural analysis, and computational approaches to study these questions.
+I study plant protein glycosylation and other post-translational modifications, with an interest in how protein-level regulation shapes plant stress responses. My work combines literature-based evidence curation, bioinformatics, structural analysis, and computational modeling.
 
-<p class="profile-links"><a href="mailto:liyanyi25@mails.ucas.ac.cn">Email</a> &nbsp;·&nbsp; <a href="https://github.com/LIYANYI-Kiven">GitHub</a> &nbsp;·&nbsp; <a href="CV.pdf">CV</a> &nbsp;·&nbsp; <a href="Chinese.html">中文</a></p>
-:::
-:::
+[Academic email](mailto:liyanyi25@mails.ucas.ac.cn) · [GitHub](https://github.com/LIYANYI-Kiven) · [Curriculum vitae](CV.pdf) · [中文](Chinese.qmd)
 
 ## Research interests {#research}
 
-- **Plant protein glycosylation:** curation and analysis of glycosylation sites, glycan structures, and supporting experimental evidence.
-- **Plant stress responses:** investigating the contribution of protein-level regulation to stress responses, mainly in rice.
-- **Protein structure and bioinformatics:** structural comparison across species and analysis of protein–protein interaction interfaces.
-- **Computational methods:** protein modification prediction and AI-assisted tools for biological literature and knowledge organization.
+::: {.research-grid}
+
+::: {.research-item}
+### Plant protein glycosylation
+Curation and analysis of glycosylation sites, glycan structures, experimental conditions, and supporting literature evidence.
+:::
+
+::: {.research-item}
+### Plant stress responses
+Investigating the role of protein-level regulation in plant responses to environmental stress, primarily in rice.
+:::
+
+::: {.research-item}
+### Structural bioinformatics
+Cross-species structural comparison, candidate protein identification, and protein–protein interaction analysis.
+:::
+
+::: {.research-item}
+### Computational modeling & resources
+Protein modification prediction and computational tools for organizing biological literature and evidence.
+:::
+
+:::
 
 ## Selected projects {#projects}
 
-- **PlantGlycoDB** *(in development)* — a data resource for plant protein glycosylation, including modification sites, glycan information, literature evidence, and related analyses.
-- **PlantGlyco Evidence RAG** *(in development)* — an evidence-oriented literature retrieval and question-answering project for plant glycosylation research.
-- **Cross-species structural search** — a workflow for identifying candidate plant proteins through structural similarity. [GitHub](https://github.com/LIYANYI-Kiven/plant2human).
-- **Rice research resources** — a collection of resources for rice genetics and plant research. [GitHub](https://github.com/LIYANYI-Kiven/rice-resource).
-- **Protein interface visualization** — workflows for visualizing protein–protein interaction interfaces and relevant residues. [GitHub](https://github.com/LIYANYI-Kiven/pymol-interface-figure).
+- **PlantGlycoDB-Web** — A web-based resource for plant protein glycosylation data. [Repository](https://github.com/LIYANYI-Kiven/PlantGlycoDB-Web)
+- **PlantGlyco-Evidence-RAG** — Evidence retrieval and question answering for plant glycosylation literature. [Repository](https://github.com/LIYANYI-Kiven/PlantGlyco-Evidence-RAG)
+- **plant2human** — A cross-species protein structural search and candidate identification workflow. [Repository](https://github.com/LIYANYI-Kiven/plant2human)
+- **pymol-interface-figure** — Visualization workflows for protein interaction interfaces and key residues. [Repository](https://github.com/LIYANYI-Kiven/pymol-interface-figure)
+- **ICML-Papers-2025-2026** — A curated collection of machine learning papers and abstracts. [Repository](https://github.com/LIYANYI-Kiven/ICML-Papers-2025-2026)
 
-## Education
+## Education {#education}
 
-- **2025.09 – Present** · Ph.D. in Genetics, University of Chinese Academy of Sciences. Institute of Genetics and Developmental Biology, Chinese Academy of Sciences; Yazhou Bay National Laboratory.
-- **2021.09 – 2025.06** · B.Sc. in Life Sciences, Zhengzhou University.
+- **2025.09 — Present** · Ph.D. Candidate in Genetics, University of Chinese Academy of Sciences. Institute of Genetics and Developmental Biology · Yazhou Bay National Laboratory.
+- **2021.09 — 2025.06** · B.Sc., School of Life Sciences, Zhengzhou University.
 
 ## Contact
 
-Academic email: [liyanyi25@mails.ucas.ac.cn](mailto:liyanyi25@mails.ucas.ac.cn)  
-GitHub: [LIYANYI-Kiven](https://github.com/LIYANYI-Kiven)
+[liyanyi25@mails.ucas.ac.cn](mailto:liyanyi25@mails.ucas.ac.cn) · [GitHub](https://github.com/LIYANYI-Kiven)

@@ -26,7 +26,7 @@ Plant protein glycosylation and other post-translational modifications; O-glycos
 | [PyMOL Interface Figure](https://github.com/LIYANYI-Kiven/pymol-interface-figure) | Protein interaction visualization and contact-auditing framework | Public |
 | [plant2human](https://github.com/LIYANYI-Kiven/plant2human) | Adapted cross-species structural similarity search workflow | Public fork |
 | [PubMed AI](https://github.com/LIYANYI-Kiven/pubmed_AI) | Literature retrieval and AI-assisted abstract screening | Public |
-| [ICML Papers & Abstracts 2025–2026](https://github.com/LIYANYI-Kiven/ICML-Papers-2025-2026) | Official proceedings metadata and abstracts | Public |
+| [ICML Papers & Abstracts 2025–2026](https://github.com/LIYANYI-Kiven/ICML-Papers-2025-2026) | Initial collection of 9,882 official proceedings records and abstracts | Public |
 
 ## Education
 

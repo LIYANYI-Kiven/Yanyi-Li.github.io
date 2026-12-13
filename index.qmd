@@ -37,7 +37,7 @@ This is an evolving research framework; individual components are at different s
 - [PyMOL Interface Figure](https://github.com/LIYANYI-Kiven/pymol-interface-figure) — Open-source protein interaction visualization and contact-auditing framework.
 - [plant2human](https://github.com/LIYANYI-Kiven/plant2human) — Adapted cross-species protein structural similarity search workflow, based on an upstream open-source project.
 - [PubMed AI](https://github.com/LIYANYI-Kiven/pubmed_AI) — Literature retrieval and AI-assisted abstract screening.
-- [ICML Papers & Abstracts 2025–2026](https://github.com/LIYANYI-Kiven/ICML-Papers-2025-2026) — Collection of official PMLR proceedings metadata and abstracts.
+- [ICML Papers & Abstracts 2025–2026](https://github.com/LIYANYI-Kiven/ICML-Papers-2025-2026) — Initial collection of 9,882 official PMLR proceedings records and abstracts from ICML 2025–2026.
 
 ## Education
 

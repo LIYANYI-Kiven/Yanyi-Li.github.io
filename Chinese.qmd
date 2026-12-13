@@ -1,19 +1,136 @@
 ---
-title: "中文简历"
-editor: 
-  markdown: 
-    wrap: 72
+title: "李彦诒 | 学术主页"
 ---
 
-## 李彦诒个人简介
+# 李彦诒
 
-李彦诒，男，中国科学院大学遗传发育研究所在读博士生，导师：*李家洋*、*李锡龙*。2025 年毕业于郑州大学生命科学学院，获理学学士学位；2025  年获研究生推荐免试资格，报送到中国科学院大学遗传与发育研究所攻读遗传学博士学位。
+<p class="profile-role">中国科学院大学 · 遗传学博士研究生</p>
 
-- 邮箱：m18238652800@163.com (优先); liyanyi25@mails.ucas.ac.cn
-- 电话：18238652800（微信同号）
-- 个人主页：<https://liyanyi-kiven.github.io/Yanyi-Li.github.io/>
+<p class="profile-affiliation">中国科学院遗传与发育生物学研究所 · 崖州湾国家实验室</p>
 
-## 教育和工作背景
+我主要关注植物蛋白质糖基化及其他翻译后修饰，尤其是蛋白质修饰在植物逆境响应中的潜在作用。研究工作结合文献证据整理、蛋白质序列与结构分析、计算建模以及科研数据资源建设，尝试从蛋白质修饰层面理解植物重要生物学过程。
 
-- 2025.09-今 中国科学院大学 遗传与发育生物学研究所&崖州湾国家实验室 在读博士
-- 2021.09-2025.06 郑州大学 生命科学学院 本科(理学学士)
+<p class="profile-links"><a href="index.html">English</a> <span>·</span> <a href="CV.pdf">下载简历</a> <span>·</span> <a href="https://github.com/LIYANYI-Kiven">GitHub</a></p>
+
+## 研究方向
+
+::: {.research-grid}
+
+::: {.research-card}
+<span class="card-kicker">01 · 植物糖生物学</span>
+
+### 植物蛋白质糖基化
+
+关注植物蛋白质糖基化及其他翻译后修饰，重点整理修饰位点、糖链结构、实验条件、组织背景与功能证据。
+:::
+
+::: {.research-card}
+<span class="card-kicker">02 · 植物逆境生物学</span>
+
+### 植物胁迫响应
+
+探索蛋白质水平调控在植物环境胁迫响应中的作用，以水稻为主要研究体系，并结合拟南芥开展比较研究。
+:::
+
+::: {.research-card}
+<span class="card-kicker">03 · 结构生物信息学</span>
+
+### 蛋白质结构与互作
+
+利用结构生物信息学开展跨物种远缘同源蛋白搜索、蛋白质互作界面分析及分子功能假设构建。
+:::
+
+::: {.research-card}
+<span class="card-kicker">04 · 计算方法</span>
+
+### 修饰预测与科研人工智能
+
+探索小样本修饰预测、证据可追溯的数据资源，以及用于文献检索和生物学知识整合的 AI 工具。
+:::
+
+:::
+
+## 代表性项目
+
+::: {.project-grid}
+
+::: {.project-card}
+<span class="card-kicker">植物糖基化数据库</span>
+
+### PlantGlycoDB
+
+植物蛋白质糖基化数据资源，支持蛋白质与位点信息检索、序列搜索、结构可视化、互作分析和蛋白质比较。
+
+[查看 GitHub 项目 ↗](https://github.com/LIYANYI-Kiven/PlantGlycoDB-Web)
+:::
+
+::: {.project-card}
+<span class="card-kicker">文献证据检索</span>
+
+### PlantGlyco Evidence RAG
+
+面向植物蛋白质糖基化研究的证据检索与问答系统，强调数据记录与原始文献之间的可追溯关系。
+
+[查看 GitHub 项目 ↗](https://github.com/LIYANYI-Kiven/PlantGlyco-Evidence-RAG)
+:::
+
+::: {.project-card}
+<span class="card-kicker">跨物种结构搜索</span>
+
+### plant2human
+
+基于蛋白质结构的跨物种搜索工作流，用于探索仅依靠序列同源搜索可能遗漏的植物候选蛋白。
+
+[查看 GitHub 项目 ↗](https://github.com/LIYANYI-Kiven/plant2human)
+:::
+
+::: {.project-card}
+<span class="card-kicker">水稻研究资源</span>
+
+### Rice research resources
+
+整理水稻遗传学、植物分子生物学和胁迫响应相关的研究资源。
+
+[查看 GitHub 项目 ↗](https://github.com/LIYANYI-Kiven/rice-resource)
+:::
+
+::: {.project-card}
+<span class="card-kicker">蛋白质结构可视化</span>
+
+### Protein interface figures
+
+用于展示蛋白质互作界面、关键残基及结构分析结果的可复用绘图流程。
+
+[查看 GitHub 项目 ↗](https://github.com/LIYANYI-Kiven/pymol-interface-figure)
+:::
+
+::: {.project-card}
+<span class="card-kicker">机器学习文献整理</span>
+
+### ICML Papers 2025–2026
+
+用于整理机器学习顶级会议论文、摘要及相关研究资料。
+
+[查看 GitHub 项目 ↗](https://github.com/LIYANYI-Kiven/ICML-Papers-2025-2026)
+:::
+
+:::
+
+## 教育经历
+
+::: {.timeline}
+**2025.09 – 至今**  
+**遗传学博士研究生** · 中国科学院大学  
+中国科学院遗传与发育生物学研究所、崖州湾国家实验室。
+
+**2021.09 – 2025.06**  
+**理学学士（生命科学）** · 郑州大学生命科学学院
+:::
+
+## 联系方式
+
+- 学术邮箱：[liyanyi25@mails.ucas.ac.cn](mailto:liyanyi25@mails.ucas.ac.cn)
+- 个人邮箱：[m18238652800@163.com](mailto:m18238652800@163.com)
+- GitHub：[github.com/LIYANYI-Kiven](https://github.com/LIYANYI-Kiven)
+
+<small class="last-updated">本主页介绍研究兴趣与代表性项目，具体研究进展和成果将随项目推进持续更新。</small>

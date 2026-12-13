@@ -42,10 +42,11 @@ title: "李彦诒"
 
 ## 科研项目 {#projects}
 
-- **PlantGlycoDB-Web** — 植物蛋白质糖基化数据资源与数据库网站。[项目仓库](https://github.com/LIYANYI-Kiven/PlantGlycoDB-Web)
-- **PlantGlyco-Evidence-RAG** — 面向植物糖基化研究的文献证据检索与问答系统。[项目仓库](https://github.com/LIYANYI-Kiven/PlantGlyco-Evidence-RAG)
+- **PlantGlycoDB-Web** — 植物蛋白质糖基化数据资源与数据库网站。（私有项目仓库）
+- **PlantGlyco-Evidence-RAG** — 面向植物糖基化研究的文献证据检索与问答系统。（私有项目仓库）
 - **plant2human** — 跨物种蛋白质结构搜索与候选同源蛋白识别工作流。[项目仓库](https://github.com/LIYANYI-Kiven/plant2human)
 - **pymol-interface-figure** — 蛋白质互作界面与关键残基可视化流程。[项目仓库](https://github.com/LIYANYI-Kiven/pymol-interface-figure)
+- **rice-resource** — 水稻遗传学与植物研究相关资源整理。[项目仓库](https://github.com/LIYANYI-Kiven/rice-resource)
 - **ICML-Papers-2025-2026** — 机器学习领域论文与摘要的整理和检索。[项目仓库](https://github.com/LIYANYI-Kiven/ICML-Papers-2025-2026)
 
 ## 教育经历 {#education}

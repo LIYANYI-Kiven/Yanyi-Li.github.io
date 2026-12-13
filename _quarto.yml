@@ -3,15 +3,14 @@ project:
   output-dir: docs
 
 website:
-  title: "Li Yanyi | 李彦诒"
+  title: "Li Yanyi"
   site-url: "https://liyanyi-kiven.github.io/Yanyi-Li.github.io/"
-  description: "Academic homepage of Li Yanyi, Ph.D. candidate in Genetics at the University of Chinese Academy of Sciences."
+  description: "Academic homepage of Li Yanyi, Ph.D. candidate in Genetics."
   favicon: images/site-logo.png
   repo-url: "https://github.com/LIYANYI-Kiven/Yanyi-Li.github.io"
-  repo-actions: [edit, issue]
   navbar:
-    background: "#142B45"
-    foreground: "#FFFFFF"
+    background: "#ffffff"
+    foreground: "#222222"
     search: false
     right:
       - text: "Home"
@@ -24,13 +23,10 @@ website:
         href: Chinese.qmd
       - text: "CV"
         href: CV.pdf
-      - icon: github
-        href: "https://github.com/LIYANYI-Kiven"
-        aria-label: "GitHub profile"
 
 format:
   html:
     theme: styles.scss
     toc: false
-    smooth-scroll: true
+    smooth-scroll: false
     link-external-newwindow: true

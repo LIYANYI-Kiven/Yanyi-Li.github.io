@@ -65,3 +65,10 @@ main{max-width:1160px;margin:auto;padding:38px 30px 80px}.hero{min-height:490px;
 .blog-profile .profile-note{height:100%}
 @media(max-width:850px){.pipeline-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.skill-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:650px){.pipeline-grid,.skill-grid,.blog-profile{grid-template-columns:1fr}.cv-header{padding:28px 23px}.cv-section{padding:22px 20px}.pipeline-step{min-height:0}}
+
+.metric-strip{display:grid;grid-template-columns:repeat(3,1fr);margin:15px 0 58px;border:1px solid var(--line);border-radius:16px;background:var(--surface);backdrop-filter:blur(16px);overflow:hidden}
+.metric-card{padding:18px 22px;display:flex;align-items:center;gap:13px}
+.metric-card+.metric-card{border-left:1px solid var(--line)}
+.metric-card strong{font:500 25px var(--serif);letter-spacing:-.04em;color:var(--accent)}
+.metric-card span{font-size:10px;line-height:1.55;color:var(--muted)}
+@media(max-width:650px){.metric-strip{grid-template-columns:1fr;margin-bottom:45px}.metric-card{padding:13px 16px}.metric-card+.metric-card{border-left:0;border-top:1px solid var(--line)}}

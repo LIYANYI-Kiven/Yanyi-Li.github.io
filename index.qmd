@@ -1,24 +1,151 @@
 ---
-title: "Yanyi Li"
+title: "Li Yanyi | 李彦诒"
 image: images/lianyujun_2025.png
 about:
-  id: hero-heading
+  id: profile
   template: trestles
-  image-width: 12em
+  image-width: 13em
   image-shape: round
   links:
-    - icon: mailbox
-      text: m18238652800@163.com
-      href: mailto:m18238652800@163.com
+    - icon: envelope
+      text: Academic email
+      href: mailto:liyanyi25@mails.ucas.ac.cn
+    - icon: github
+      text: GitHub
+      href: https://github.com/LIYANYI-Kiven
 ---
 
-::: {#hero-heading}
+::: {#profile}
 
-Li Yanyi, male, is a current Ph.D. student at the Institute of Genetics and Developmental Biology, University of Chinese Academy of Sciences, supervised by Li Jiayangand Li Xilong. He graduated in 2025 from the School of Life Sciences, Zhengzhou University, with a Bachelor of Science degree; in 2025, he obtained a recommendation for exemption from the postgraduate entrance examination and was admitted to the Institute of Genetics and Developmental Biology, University of Chinese Academy of Sciences to pursue a Ph.D. in Genetics. 
+<p class="profile-role">Ph.D. Candidate in Genetics · University of Chinese Academy of Sciences</p>
 
-## Background
+<p class="profile-affiliation">Institute of Genetics and Developmental Biology, Chinese Academy of Sciences · Yazhou Bay National Laboratory</p>
 
-- 2025.09 - Present: University of Chinese Academy of Sciences, Institute of Genetics and Developmental Biology & Yazhou Bay National Laboratory, Current Ph.D. student
+I am a genetics Ph.D. candidate interested in how protein post-translational modifications shape plant biology, especially the regulation of plant stress responses. My work combines evidence curation, protein sequence and structure analysis, computational modeling, and the development of research data resources.
 
-- 2021.09 - 2025.06: Zhengzhou University, School of Life Sciences, Undergraduate (Bachelor of Science)
+<p class="profile-links"><a href="#research">Research interests</a> <span>·</span> <a href="#projects">Selected projects</a> <span>·</span> <a href="CV.pdf">Curriculum vitae</a></p>
+
 :::
+
+## Research interests {#research}
+
+::: {.research-grid}
+
+::: {.research-card}
+<span class="card-kicker">01 · PLANT BIOLOGY</span>
+
+### Plant protein glycosylation
+
+Understanding plant protein glycosylation and other post-translational modifications, including their sites, glycan structures, biological contexts, and functional significance.
+:::
+
+::: {.research-card}
+<span class="card-kicker">02 · STRESS BIOLOGY</span>
+
+### Plant stress responses
+
+Exploring how protein-level regulation contributes to plant responses to environmental stresses, with rice as a major research system and Arabidopsis as a comparative model.
+:::
+
+::: {.research-card}
+<span class="card-kicker">03 · STRUCTURAL BIOLOGY</span>
+
+### Protein structure & interactions
+
+Applying structural bioinformatics to identify remote homologs, analyze protein–protein interfaces, and generate testable hypotheses about molecular function.
+:::
+
+::: {.research-card}
+<span class="card-kicker">04 · COMPUTATIONAL METHODS</span>
+
+### Predictive models & scientific AI
+
+Developing evidence-aware data resources, modification prediction strategies, and AI-assisted tools for literature retrieval and biological knowledge integration.
+:::
+
+:::
+
+## Selected projects {#projects}
+
+The projects below reflect my current interests in plant glycosylation, structural bioinformatics, and reproducible computational research.
+
+::: {.project-grid}
+
+::: {.project-card}
+<span class="card-kicker">DATABASE · PLANT GLYCOBIOLOGY</span>
+
+### PlantGlycoDB
+
+A web-based resource for plant protein glycosylation, with protein and site records, sequence search, structure visualization, interaction analysis, and protein comparison.
+
+[GitHub repository ↗](https://github.com/LIYANYI-Kiven/PlantGlycoDB-Web)
+:::
+
+::: {.project-card}
+<span class="card-kicker">EVIDENCE RETRIEVAL · RAG</span>
+
+### PlantGlyco Evidence RAG
+
+An evidence-oriented retrieval and question-answering system designed to connect glycosylation records with traceable literature support.
+
+[GitHub repository ↗](https://github.com/LIYANYI-Kiven/PlantGlyco-Evidence-RAG)
+:::
+
+::: {.project-card}
+<span class="card-kicker">STRUCTURAL BIOINFORMATICS</span>
+
+### plant2human
+
+A cross-species structural search workflow for exploring candidate plant proteins that may be missed by sequence-only homology searches.
+
+[GitHub repository ↗](https://github.com/LIYANYI-Kiven/plant2human)
+:::
+
+::: {.project-card}
+<span class="card-kicker">RICE GENETICS · RESOURCES</span>
+
+### Rice research resources
+
+A curated collection of resources supporting rice genetics, plant molecular biology, and stress-response research.
+
+[GitHub repository ↗](https://github.com/LIYANYI-Kiven/rice-resource)
+:::
+
+::: {.project-card}
+<span class="card-kicker">MOLECULAR VISUALIZATION</span>
+
+### Protein interface figures
+
+Reusable workflows for visualizing protein–protein interaction interfaces and highlighting residues relevant to structural hypotheses.
+
+[GitHub repository ↗](https://github.com/LIYANYI-Kiven/pymol-interface-figure)
+:::
+
+::: {.project-card}
+<span class="card-kicker">MACHINE LEARNING · READING</span>
+
+### ICML Papers 2025–2026
+
+A collection for organizing machine-learning conference papers, abstracts, and research notes.
+
+[GitHub repository ↗](https://github.com/LIYANYI-Kiven/ICML-Papers-2025-2026)
+:::
+
+:::
+
+## Education
+
+::: {.timeline}
+**2025.09 – Present**  
+**Ph.D. in Genetics** · University of Chinese Academy of Sciences  
+Institute of Genetics and Developmental Biology, Chinese Academy of Sciences; Yazhou Bay National Laboratory.
+
+**2021.09 – 2025.06**  
+**B.Sc. in Life Sciences** · Zhengzhou University
+:::
+
+## Contact
+
+For academic correspondence, please use [liyanyi25@mails.ucas.ac.cn](mailto:liyanyi25@mails.ucas.ac.cn). You can also find my code and research resources on [GitHub](https://github.com/LIYANYI-Kiven).
+
+<small class="last-updated">This website presents research interests and selected ongoing projects. Project status and outputs are updated as the work develops.</small>

@@ -4,11 +4,11 @@ title: "Research outputs"
 
 # Research outputs
 
-This page distinguishes public software and data resources from peer-reviewed publications and work in progress.
+This page distinguishes public software and data resources from peer-reviewed publications and work in progress. 本页区分公开软件与数据资源、同行评审论文及正在开展的研究。
 
 ## Peer-reviewed publications
 
-No peer-reviewed journal articles are listed here at present. Bibliographic records will be added after publication and verification.
+No peer-reviewed journal articles are listed here at present. Bibliographic records will be added after publication and verification. 目前尚未列出可公开核验的同行评审期刊论文，后续将在发表并核实书目信息后更新。
 
 ## Public software and data resources
 

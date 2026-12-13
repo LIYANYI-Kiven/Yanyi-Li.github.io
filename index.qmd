@@ -2,58 +2,36 @@
 title: "Li Yanyi"
 ---
 
-<div class="eyebrow">ACADEMIC PROFILE · 2026</div>
-
 # Li Yanyi
 
 **Ph.D. Candidate in Genetics · University of Chinese Academy of Sciences**
 
 Institute of Genetics and Developmental Biology, Chinese Academy of Sciences · Yazhou Bay National Laboratory
 
-I study plant protein glycosylation and other post-translational modifications, with an interest in how protein-level regulation shapes plant stress responses. My work combines literature-based evidence curation, bioinformatics, structural analysis, and computational modeling.
+My research focuses on plant protein glycosylation and other post-translational modifications, particularly their potential roles in plant stress responses. I combine literature-based evidence curation, bioinformatics, protein structure analysis and computational modeling, with rice as a primary research system.
 
-[Academic email](mailto:liyanyi25@mails.ucas.ac.cn) · [GitHub](https://github.com/LIYANYI-Kiven) · [Curriculum vitae](CV.pdf) · [中文](Chinese.qmd)
+- [Research blog](blog/)
+- [Curriculum vitae](CV.pdf)
+- [Academic email](mailto:liyanyi25@mails.ucas.ac.cn)
+- [GitHub](https://github.com/LIYANYI-Kiven)
 
-## Research interests {#research}
+## Research interests
 
-::: {.research-grid}
+1. Plant protein glycosylation
+2. Plant stress responses
+3. Structural bioinformatics
+4. Computational modeling and knowledge resources
 
-::: {.research-item}
-### Plant protein glycosylation
-Curation and analysis of glycosylation sites, glycan structures, experimental conditions, and supporting literature evidence.
-:::
+## Selected projects
 
-::: {.research-item}
-### Plant stress responses
-Investigating the role of protein-level regulation in plant responses to environmental stress, primarily in rice.
-:::
+- **PlantGlycoDB-Web** — Plant protein glycosylation data resource (private, in development).
+- **PlantGlyco-Evidence-RAG** — Evidence retrieval and question answering for plant glycosylation literature (private, in development).
+- [plant2human](https://github.com/LIYANYI-Kiven/plant2human) — Cross-species protein structural search.
+- [pymol-interface-figure](https://github.com/LIYANYI-Kiven/pymol-interface-figure) — Protein interaction interface visualization.
+- [rice-resource](https://github.com/LIYANYI-Kiven/rice-resource) — Rice and plant research resources.
+- [ICML-Papers-2025-2026](https://github.com/LIYANYI-Kiven/ICML-Papers-2025-2026) — ICML paper abstracts and references.
 
-::: {.research-item}
-### Structural bioinformatics
-Cross-species structural comparison, candidate protein identification, and protein–protein interaction analysis.
-:::
+## Education
 
-::: {.research-item}
-### Computational modeling & resources
-Protein modification prediction and computational tools for organizing biological literature and evidence.
-:::
-
-:::
-
-## Selected projects {#projects}
-
-- **PlantGlycoDB-Web** — A web-based resource for plant protein glycosylation data. (private repository)
-- **PlantGlyco-Evidence-RAG** — Evidence retrieval and question answering for plant glycosylation literature. (private repository)
-- **plant2human** — A cross-species protein structural search and candidate identification workflow. [Repository](https://github.com/LIYANYI-Kiven/plant2human)
-- **pymol-interface-figure** — Visualization workflows for protein interaction interfaces and key residues. [Repository](https://github.com/LIYANYI-Kiven/pymol-interface-figure)
-- **rice-resource** — A collection of resources for rice genetics and plant research. [Repository](https://github.com/LIYANYI-Kiven/rice-resource)
-- **ICML-Papers-2025-2026** — A curated collection of machine learning papers and abstracts. [Repository](https://github.com/LIYANYI-Kiven/ICML-Papers-2025-2026)
-
-## Education {#education}
-
-- **2025.09 — Present** · Ph.D. Candidate in Genetics, University of Chinese Academy of Sciences. Institute of Genetics and Developmental Biology · Yazhou Bay National Laboratory.
-- **2021.09 — 2025.06** · B.Sc., School of Life Sciences, Zhengzhou University.
-
-## Contact
-
-[liyanyi25@mails.ucas.ac.cn](mailto:liyanyi25@mails.ucas.ac.cn) · [GitHub](https://github.com/LIYANYI-Kiven)
+- **2025.09–Present:** Ph.D. Candidate in Genetics, University of Chinese Academy of Sciences; Institute of Genetics and Developmental Biology · Yazhou Bay National Laboratory. Supervisors: Jiayang Li and Xilong Li.
+- **2021.09–2025.06:** B.Sc., School of Life Sciences, Zhengzhou University.

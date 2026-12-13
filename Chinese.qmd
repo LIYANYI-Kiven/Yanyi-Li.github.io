@@ -37,7 +37,7 @@ title: "李彦诒"
 - [PyMOL Interface Figure](https://github.com/LIYANYI-Kiven/pymol-interface-figure) — 蛋白质互作可视化与接触审查开源框架。
 - [plant2human](https://github.com/LIYANYI-Kiven/plant2human) — 基于上游开源项目适配的跨物种蛋白质结构相似性搜索工作流。
 - [PubMed AI](https://github.com/LIYANYI-Kiven/pubmed_AI) — 文献检索与 AI 辅助摘要筛选工具。
-- [ICML Papers & Abstracts 2025–2026](https://github.com/LIYANYI-Kiven/ICML-Papers-2025-2026) — 官方 PMLR 论文元数据与摘要整理项目。
+- [ICML Papers & Abstracts 2025–2026](https://github.com/LIYANYI-Kiven/ICML-Papers-2025-2026) — 官方 PMLR 论文元数据与摘要整理项目，初始收集包含 ICML 2025–2026 共 9,882 条记录。
 
 ## 教育经历
 

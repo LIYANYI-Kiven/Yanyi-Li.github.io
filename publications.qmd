@@ -14,7 +14,7 @@ Bibliographic records are being curated and will be added after author identity,
 
 - **2025:** University-level Outstanding Undergraduate Thesis, Zhengzhou University — “Integration and analysis of post-translational modifications associated with plant abiotic stress responses” (supervisor: Cheng Han).
 - **2024:** Third Prize, Innovation & Entrepreneurship category, 9th National College Student Life Science Competition (team award).
-- **2024:** Co-inventor, utility model patent CN221082447U, “Experimental Snail Rearing Box” (一种实验用蜗牛培养箱), granted and published 7 June 2024. 目前尚未列出可公开核验的同行评审期刊论文，后续将在发表并核实书目信息后更新。
+- **2024:** Co-inventor, utility model patent CN221082447U, “Experimental Snail Rearing Box” (一种实验用蜗牛培养箱), granted and published 7 June 2024. Google Patents currently displays a fee-related expired status; current legal status should be checked with CNIPA. 目前尚未列出可公开核验的同行评审期刊论文，后续将在发表并核实书目信息后更新。
 
 ## Public software and data resources
 

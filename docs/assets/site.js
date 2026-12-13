@@ -42,7 +42,7 @@
     revealNodes.forEach(node => observer.observe(node));
   } else revealNodes.forEach(node => node.classList.add('is-visible'));
 
-  document.querySelectorAll('.research-card').forEach(card => {
+  document.querySelectorAll('.glass-nav,.portrait-glass,.button,.icon-button').forEach(surface => {\n    surface.addEventListener('pointermove', event => {\n      if (event.pointerType !== 'mouse') return;\n      const rect = surface.getBoundingClientRect();\n      surface.style.setProperty('--shine-x', (event.clientX - rect.left) + 'px');\n      surface.style.setProperty('--shine-y', (event.clientY - rect.top) + 'px');\n    });\n  });\n\n  document.querySelectorAll('.research-card').forEach(card => {
     card.addEventListener('pointermove', event => {
       if (event.pointerType !== 'mouse') return;
       const rect = card.getBoundingClientRect();

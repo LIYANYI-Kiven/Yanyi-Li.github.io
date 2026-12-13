@@ -19,6 +19,8 @@ website:
         href: index.qmd#research
       - text: "Projects"
         href: index.qmd#projects
+      - text: "Blog"
+        href: blog/
       - text: "中文"
         href: Chinese.qmd
       - text: "CV"
@@ -28,5 +30,5 @@ format:
   html:
     theme: styles.scss
     toc: false
-    smooth-scroll: false
+    smooth-scroll: true
     link-external-newwindow: true

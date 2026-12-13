@@ -2,43 +2,57 @@
 title: "李彦诒"
 ---
 
-::: {.profile}
-![](images/lianyujun_2025.png){.profile-photo}
+<div class="eyebrow">ACADEMIC PROFILE · 2026</div>
 
-::: {.profile-content}
 # 李彦诒
 
-<p class="profile-position">中国科学院大学 · 遗传学博士研究生</p>
+**中国科学院大学 · 遗传学博士研究生**
 
-<p class="profile-affiliation">中国科学院遗传与发育生物学研究所 · 崖州湾国家实验室</p>
+中国科学院遗传与发育生物学研究所 · 崖州湾国家实验室
 
-我的研究兴趣主要包括植物蛋白质糖基化、蛋白质翻译后修饰及其在植物逆境响应中的作用。研究中结合文献证据整理、生物信息学、蛋白质结构分析和计算方法，探索相关生物学问题。
+关注植物蛋白质糖基化及其他翻译后修饰，探索蛋白质水平调控在植物逆境响应中的作用。研究结合实验文献证据、生物信息学、蛋白质结构分析与计算建模。
 
-<p class="profile-links"><a href="mailto:liyanyi25@mails.ucas.ac.cn">学术邮箱</a> &nbsp;·&nbsp; <a href="https://github.com/LIYANYI-Kiven">GitHub</a> &nbsp;·&nbsp; <a href="CV.pdf">简历</a> &nbsp;·&nbsp; <a href="index.html">English</a></p>
-:::
-:::
+[学术邮箱](mailto:liyanyi25@mails.ucas.ac.cn) · [GitHub](https://github.com/LIYANYI-Kiven) · [简历](CV.pdf) · [English](index.qmd)
 
 ## 研究方向 {#research}
 
-- **植物蛋白质糖基化：** 整理和分析植物蛋白质糖基化位点、糖链结构及其原始实验依据。
-- **植物逆境响应：** 研究蛋白质水平调控在植物胁迫响应中的作用，以水稻为主要研究体系。
-- **蛋白质结构与生物信息学：** 开展跨物种蛋白质结构比较及蛋白质互作界面分析。
-- **计算方法：** 探索蛋白质修饰预测，以及辅助生物学文献和知识整理的人工智能工具。
+::: {.research-grid}
 
-## 代表性项目 {#projects}
+::: {.research-item}
+### 植物蛋白质糖基化
+整理和分析植物蛋白质糖基化位点、糖链结构、实验条件及其原始文献证据。
+:::
 
-- **PlantGlycoDB（开发中）**：植物蛋白质糖基化数据资源，整理修饰位点、糖链信息、文献证据及相关分析。
-- **PlantGlyco Evidence RAG（开发中）**：面向植物糖基化研究的文献证据检索与问答项目。
-- **跨物种结构搜索：** 基于结构相似性寻找植物候选蛋白的工作流。[GitHub](https://github.com/LIYANYI-Kiven/plant2human)。
-- **水稻研究资源：** 水稻遗传学与植物研究相关资源整理。[GitHub](https://github.com/LIYANYI-Kiven/rice-resource)。
-- **蛋白质互作界面可视化：** 用于展示蛋白质互作界面及关键残基的绘图流程。[GitHub](https://github.com/LIYANYI-Kiven/pymol-interface-figure)。
+::: {.research-item}
+### 植物逆境响应
+以水稻为主要研究体系，探索蛋白质水平调控在植物环境胁迫响应中的作用。
+:::
 
-## 教育经历
+::: {.research-item}
+### 蛋白质结构生物信息学
+开展跨物种结构比较、候选蛋白识别及蛋白质互作界面分析。
+:::
 
-- **2025.09 – 至今** · 中国科学院大学遗传学博士研究生；中国科学院遗传与发育生物学研究所、崖州湾国家实验室。
-- **2021.09 – 2025.06** · 郑州大学生命科学学院，理学学士。
+::: {.research-item}
+### 计算建模与知识资源
+探索蛋白质修饰预测模型，以及面向生命科学文献和证据组织的计算工具。
+:::
+
+:::
+
+## 科研项目 {#projects}
+
+- **PlantGlycoDB-Web** — 植物蛋白质糖基化数据资源与数据库网站。[项目仓库](https://github.com/LIYANYI-Kiven/PlantGlycoDB-Web)
+- **PlantGlyco-Evidence-RAG** — 面向植物糖基化研究的文献证据检索与问答系统。[项目仓库](https://github.com/LIYANYI-Kiven/PlantGlyco-Evidence-RAG)
+- **plant2human** — 跨物种蛋白质结构搜索与候选同源蛋白识别工作流。[项目仓库](https://github.com/LIYANYI-Kiven/plant2human)
+- **pymol-interface-figure** — 蛋白质互作界面与关键残基可视化流程。[项目仓库](https://github.com/LIYANYI-Kiven/pymol-interface-figure)
+- **ICML-Papers-2025-2026** — 机器学习领域论文与摘要的整理和检索。[项目仓库](https://github.com/LIYANYI-Kiven/ICML-Papers-2025-2026)
+
+## 教育经历 {#education}
+
+- **2025.09 — 至今** · 中国科学院大学遗传学博士研究生；中国科学院遗传与发育生物学研究所 · 崖州湾国家实验室。
+- **2021.09 — 2025.06** · 郑州大学生命科学学院 · 理学学士。
 
 ## 联系方式
 
-学术邮箱：[liyanyi25@mails.ucas.ac.cn](mailto:liyanyi25@mails.ucas.ac.cn)  
-GitHub：[LIYANYI-Kiven](https://github.com/LIYANYI-Kiven)
+[学术邮箱](mailto:liyanyi25@mails.ucas.ac.cn) · [GitHub](https://github.com/LIYANYI-Kiven)

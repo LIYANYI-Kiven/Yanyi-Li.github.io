@@ -1,37 +1,36 @@
 project:
   type: website
   output-dir: docs
-  
+
 website:
-  page-navigation: true
-  title: "Yanyi Li"
-  site-url: https://lianyujun.github.io
+  title: "Li Yanyi | 李彦诒"
+  site-url: "https://liyanyi-kiven.github.io/Yanyi-Li.github.io/"
+  description: "Academic homepage of Li Yanyi, Ph.D. candidate in Genetics at the University of Chinese Academy of Sciences."
   favicon: images/site-logo.png
-  repo-url: https://github.com/lianyujun/lianyujun.github.io
+  repo-url: "https://github.com/LIYANYI-Kiven/Yanyi-Li.github.io"
   repo-actions: [edit, issue]
-  
-  navbar: 
-    background: "#A9CCE3"
-    search: true
-    right: 
+  navbar:
+    background: "#142B45"
+    foreground: "#FFFFFF"
+    search: false
+    right:
       - text: "Home"
         href: index.qmd
-      - text: "Publications"
-        href: publications.qmd
-      - text: "Books"
-        href: books.qmd
-      - text: "Blogs"
-        href: blog.qmd
-      - text: "Codes"
-        href: codes.qmd
+      - text: "Research"
+        href: index.qmd#research
+      - text: "Projects"
+        href: index.qmd#projects
       - text: "中文"
         href: Chinese.qmd
       - text: "CV"
         href: CV.pdf
+      - icon: github
+        href: "https://github.com/LIYANYI-Kiven"
+        aria-label: "GitHub profile"
 
 format:
   html:
     theme: styles.scss
-    toc: true            # 启用目录
-    toc-position: right  # 将目录放置在页面的右侧
-    toc-depth: 3         # 设置目录的深度，数字越大，目录越详细
+    toc: false
+    smooth-scroll: true
+    link-external-newwindow: true

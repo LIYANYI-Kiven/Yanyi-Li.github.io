@@ -38,7 +38,7 @@ My research focuses on plant protein glycosylation and other post-translational 
 - **PyMOL Interface Figure:** Open-source framework for protein interaction visualization and contact auditing.
 - **plant2human:** Adapted workflow for cross-species protein structural similarity search, based on an upstream open-source project.
 - **PubMed AI:** Literature retrieval and AI-assisted abstract screening workflow.
-- **ICML Papers & Abstracts 2025–2026:** Collection of official proceedings metadata and abstracts.
+- **ICML Papers & Abstracts 2025–2026:** Initial collection of 9,882 official proceedings records and abstracts.
 
 ## Methods & technical interests
 

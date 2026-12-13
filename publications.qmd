@@ -16,7 +16,7 @@ No peer-reviewed journal articles are listed here at present. Bibliographic reco
 - [PyMOL Interface Figure](https://github.com/LIYANYI-Kiven/pymol-interface-figure) — protein interaction visualization and contact-auditing framework.
 - [PubMed AI](https://github.com/LIYANYI-Kiven/pubmed_AI) — literature retrieval and AI-assisted abstract screening.
 - [plant2human](https://github.com/LIYANYI-Kiven/plant2human) — adapted cross-species structural similarity search workflow based on an upstream open-source project.
-- [ICML Papers & Abstracts 2025–2026](https://github.com/LIYANYI-Kiven/ICML-Papers-2025-2026) — collection of official PMLR proceedings metadata and abstracts.
+- [ICML Papers & Abstracts 2025–2026](https://github.com/LIYANYI-Kiven/ICML-Papers-2025-2026) — initial collection of 9,882 official PMLR proceedings records and abstracts from ICML 2025–2026.
 
 ## Research platforms in development
 

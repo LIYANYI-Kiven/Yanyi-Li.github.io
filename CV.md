@@ -46,7 +46,11 @@ My research focuses on plant protein glycosylation and other post-translational 
 - **PubMed AI:** Literature retrieval and AI-assisted abstract screening workflow.
 - **ICML Papers & Abstracts 2025–2026:** Initial collection of 9,882 official PMLR main-conference records and abstracts (3,330 ICML 2025; 6,552 ICML 2026).
 - **Plant GH–glycopeptide docking screen:** Private archive of 2,152 ZDOCK runs across 430 plant GH structures, including holo/apo comparisons.
-- **Glycosyltransferase engineering:** Computational exploration of mutation prioritization for altered glycan-substrate recognition while retaining enzyme activity.
+- **LFNG glycosyltransferase engineering:** Computational mutation prioritization to explore altered glycan-substrate recognition while retaining enzymatic activity.
+
+## Working doctoral research theme
+
+Computational discovery and experimental validation of plant protein glycosylation-mediated stress-resistance mechanisms, using rice and Arabidopsis. This is a working research title, not a finalized dissertation title.
 
 ## Research systems & data scale
 

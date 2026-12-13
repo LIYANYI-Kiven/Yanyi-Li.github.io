@@ -1,18 +1,27 @@
 # About this research notebook
 
-This blog documents the process of learning, building and investigating problems in plant molecular biology and computational life science. It is intended as a research notebook rather than a stream of unverified claims.
+Welcome to my research notebook. I am Li Yanyi, a Ph.D. candidate in Genetics at the University of Chinese Academy of Sciences, affiliated with the Institute of Genetics and Developmental Biology, Chinese Academy of Sciences, and Yazhou Bay National Laboratory.
 
-## Research themes
+## Research interests
 
-My current interests include plant protein glycosylation and other post-translational modifications, protein-level regulation in plant stress responses, cross-species protein structure comparison, protein–protein interactions and computational modeling. Rice is my primary research system, with Arabidopsis and other plants providing useful comparative contexts.
+My main research interest is plant protein glycosylation and its potential contribution to plant stress responses. I work on the organization and verification of glycosylation evidence, computational prediction of modification sites, integration of stress-related datasets, and protein structure-based analysis. Rice is my primary research system; Arabidopsis and other plant species provide comparative contexts.
 
-## What I plan to write about
+Related computational interests include cross-species structural similarity search, protein–protein interaction interfaces, biological data resources and evidence-grounded retrieval systems.
 
-- **Literature notes:** reading and evaluating primary research, with attention to original evidence and experimental details.
-- **Methods and tools:** bioinformatics workflows, protein structure analysis, visualization and reproducible computational practice.
-- **Research development:** ideas, project design, model development and lessons from building scientific data resources.
-- **AI for science:** practical applications and limitations of AI tools in research workflows.
+## Research projects
+
+- **PlantGlycoDB:** an in-development plant protein glycosylation resource with sequence search, structure visualization, interaction-network analysis and protein comparison.
+- **PlantGlyco Evidence RAG:** an in-development evidence retrieval and question-answering system for plant glycosylation literature.
+- **Rice & crop research resources:** a public catalogue of datasets, databases, tools and platforms.
+- **Computational tools:** workflows for protein structural similarity search, interaction visualization and biomedical literature screening.
+
+## What I write about
+
+- **Literature notes:** reading primary studies and checking claims against original evidence.
+- **Methods and tools:** bioinformatics, structural analysis, visualization and reproducible computational workflows.
+- **Research development:** project design, data-resource construction, model development and lessons learned.
+- **AI for science:** practical applications and limitations of AI-assisted scientific research.
 
 ## Evidence first
 
-For scientific topics, I will distinguish published evidence from hypotheses, computational predictions and personal interpretation. Data provenance, source traceability and reproducibility are more important than publishing frequent updates.
+I distinguish published results from computational predictions, ongoing work and personal hypotheses. For data-related topics, source provenance and the ability to locate the original experimental evidence matter as much as the displayed result. The goal is to make this notebook useful, transparent and reproducible.

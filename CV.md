@@ -26,6 +26,7 @@ My research focuses on plant protein glycosylation and other post-translational 
 ## Honors & intellectual property
 
 - **2024:** Third Prize, Innovation & Entrepreneurship category, 9th National College Student Life Science Competition (team award).
+- **2024:** Team member of a second project listed in the 9th National College Student Life Science Competition science-exploration award list: “Effects of cigarette-butt exposure on terrestrial snail toxicity and resting-site preferences”.
 - **2024:** Co-inventor, utility model patent CN221082447U, “Experimental Snail Rearing Box” (一种实验用蜗牛培养箱), granted and published 7 June 2024.
 
 ## Research interests

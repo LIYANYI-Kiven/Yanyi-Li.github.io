@@ -1,20 +1,26 @@
 ---
-title: "Publications"
-editor: visual
+title: "Research outputs"
 ---
 
-::: callout-note
-## Links
+# Research outputs
 
-> -   
-:::
+This page distinguishes public software and data resources from peer-reviewed publications and work in progress.
 
- 
+## Peer-reviewed publications
 
-## 期刊论文
+No peer-reviewed journal articles are listed here at present. Bibliographic records will be added after publication and verification.
 
--   暂无
+## Public software and data resources
 
-## 科研项目
+- [Rice & Crop Research Resource Catalogue](https://github.com/LIYANYI-Kiven/rice-resource) — a public catalogue of 532 datasets, databases, tools and platform resources.
+- [PyMOL Interface Figure](https://github.com/LIYANYI-Kiven/pymol-interface-figure) — protein interaction visualization and contact-auditing framework.
+- [PubMed AI](https://github.com/LIYANYI-Kiven/pubmed_AI) — literature retrieval and AI-assisted abstract screening.
+- [plant2human](https://github.com/LIYANYI-Kiven/plant2human) — adapted cross-species structural similarity search workflow based on an upstream open-source project.
+- [ICML Papers & Abstracts 2025–2026](https://github.com/LIYANYI-Kiven/ICML-Papers-2025-2026) — collection of official PMLR proceedings metadata and abstracts.
 
-1.  无
+## Research platforms in development
+
+- **PlantGlycoDB** — plant protein glycosylation database.
+- **PlantGlyco Evidence RAG** — evidence-grounded retrieval and question-answering system for plant glycosylation literature.
+
+Private development repositories are not linked from this page.

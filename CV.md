@@ -42,7 +42,7 @@ My research focuses on plant protein glycosylation and other post-translational 
 - **PlantGlycoDB:** Plant protein glycosylation database under development, with sequence search, 3D structure visualization, PPI network analysis and protein comparison.
 - **PlantGlyco Evidence RAG:** Evidence-grounded retrieval and question-answering system for plant glycosylation literature (in development).
 - **Rice & Crop Research Resource Catalogue:** Public catalogue of 532 datasets, databases, tools and platform resources.
-- **PyMOL Interface Figure:** Open-source framework for protein interaction visualization and contact auditing.
+- **PyMOL Interface Figure:** publication-figure framework with 12 style presets, seven geometry-based interaction classes, independent chemical-bond auditing, 40 unit tests and PNG/TIFF/PDF/SVG export.
 - **plant2human:** Adapted workflow for cross-species protein structural similarity search, based on an upstream open-source project.
 - **PubMed AI:** Literature retrieval and AI-assisted abstract screening workflow.
 - **ICML Papers & Abstracts 2025–2026:** Initial collection of 9,882 official PMLR main-conference records and abstracts (3,330 ICML 2025; 6,552 ICML 2026).

@@ -1,11 +1,21 @@
 ---
-title: "Blogs"
-editor: 
-  markdown: 
-    wrap: 72
+title: "Research Blog"
 ---
 
-&emsp;
+# Research notes, methods & ideas
 
-## New 10
+A working notebook on plant protein glycosylation, plant stress biology, structural bioinformatics, computational methods and AI for life-science research.
 
+[Open the published blog](https://liyanyi-kiven.github.io/Yanyi-Li.github.io/blog/)
+
+## Topics
+
+- Plant protein glycosylation
+- Plant stress biology
+- Structural bioinformatics
+- Protein modeling
+- Literature notes
+- AI for science
+- Research tools
+
+The blog is maintained as a place for carefully checked notes and reproducible workflows. Scientific claims will be distinguished from hypotheses and computational predictions.

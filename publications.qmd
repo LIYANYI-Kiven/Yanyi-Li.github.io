@@ -8,7 +8,13 @@ This page distinguishes public software and data resources from peer-reviewed pu
 
 ## Peer-reviewed publications
 
-No peer-reviewed journal articles are listed here at present. Bibliographic records will be added after publication and verification. 目前尚未列出可公开核验的同行评审期刊论文，后续将在发表并核实书目信息后更新。
+Bibliographic records are being curated and will be added after author identity, author order and publication details have been verified. Ongoing manuscripts are not presented as published work.
+
+## Awards & intellectual property
+
+- **2025:** University-level Outstanding Undergraduate Thesis, Zhengzhou University — “Integration and analysis of post-translational modifications associated with plant abiotic stress responses” (supervisor: Cheng Han).
+- **2024:** Third Prize, Innovation & Entrepreneurship category, 9th National College Student Life Science Competition (team award).
+- **2024:** Co-inventor, utility model patent CN221082447U, “Experimental Snail Rearing Box” (一种实验用蜗牛培养箱), granted and published 7 June 2024. 目前尚未列出可公开核验的同行评审期刊论文，后续将在发表并核实书目信息后更新。
 
 ## Public software and data resources
 
@@ -17,6 +23,12 @@ No peer-reviewed journal articles are listed here at present. Bibliographic reco
 - [PubMed AI](https://github.com/LIYANYI-Kiven/pubmed_AI) — literature retrieval and AI-assisted abstract screening.
 - [plant2human](https://github.com/LIYANYI-Kiven/plant2human) — adapted cross-species structural similarity search workflow based on an upstream open-source project.
 - [ICML Papers & Abstracts 2025–2026](https://github.com/LIYANYI-Kiven/ICML-Papers-2025-2026) — initial collection of 9,882 official PMLR proceedings records and abstracts from ICML 2025–2026.
+
+## Private research systems in development
+
+- **PlantGlycoDB:** repository snapshot includes 30,926 protein records, 31,601 evidence records, 20,193 structure files and 21,541 PPI network records.
+- **PlantGlyco Evidence RAG:** entity resolution, SQL lookup, vector/graph/tree retrieval, evidence review and DSH/MCP integration.
+- **Plant GH–glycopeptide docking screen:** private archive of 2,152 ZDOCK runs across 430 plant GH structures, including holo/apo comparisons.
 
 ## Research platforms in development
 

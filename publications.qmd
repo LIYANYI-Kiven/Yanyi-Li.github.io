@@ -6,15 +6,69 @@ title: "Research outputs"
 
 This page distinguishes public software and data resources from peer-reviewed publications and work in progress. 本页区分公开软件与数据资源、同行评审论文及正在开展的研究。
 
+[OpenReview](https://openreview.net/profile?id=%7E%E6%9D%8E%E5%BD%A6%E8%AF%921) · [ORCID](https://orcid.org/0009-0007-4513-4685) · [ICML conference](https://icml.cc/) · [ICML collection](https://github.com/LIYANYI-Kiven/ICML-Papers-2025-2026)
+
 ## Peer-reviewed publications
 
 Bibliographic records are being curated and will be added after author identity, author order and publication details have been verified. Ongoing manuscripts are not presented as published work.
 
-## Awards & intellectual property
+## Honors & awards
 
-- **2025:** University-level Outstanding Undergraduate Thesis, Zhengzhou University — “Integration and analysis of post-translational modifications associated with plant abiotic stress responses” (supervisor: Cheng Han).
-- **2024:** Third Prize, Innovation & Entrepreneurship category, 9th National College Student Life Science Competition (team award).
-- **2024:** Co-inventor, utility model patent CN221082447U, “Experimental Snail Rearing Box” (一种实验用蜗牛培养箱), granted and published 7 June 2024. Google Patents currently displays a fee-related expired status; current legal status should be checked with CNIPA. 目前尚未列出可公开核验的同行评审期刊论文，后续将在发表并核实书目信息后更新。
+### 2025–2026
+
+- Merit Student — University of Chinese Academy of Sciences
+- Academic Scholarship — University of Chinese Academy of Sciences
+
+### Graduate studies
+
+- Outstanding Library Assistant · New Media — University of Chinese Academy of Sciences Library
+- Outstanding Library Assistant · General Services — University of Chinese Academy of Sciences Library
+
+### 2025
+
+- **Provincial** · Outstanding Bachelor’s Thesis · Henan Province — School of Life Sciences, Zhengzhou University · Class of 2025
+- **University** · Outstanding Undergraduate Thesis · Zhengzhou University — Integration and analysis of post-translational modifications associated with plant abiotic stress responses · Advisor: Han Cheng [Award list](https://www5.zzu.edu.cn/jwc/info/1125/4614.htm)
+- **Second Class** · Outstanding Student Scholarship · Zhengzhou University
+
+### 2024
+
+- **National · Second Prize** · 9th China Undergraduate Life Sciences Contest — Innovation & Entrepreneurship · Business Ideas · Lijianmei (Y20243745) [Award list](https://cdn.zizzs.com/1722913372240%E9%99%84%E4%BB%B61-4.pdf#page=24)
+- **National · Third Prize** · 9th China Undergraduate Life Sciences Contest — Innovation & Entrepreneurship · Innovation · Cigarette butt leachate toxicity in earthworms (X20243710) [Award list](https://cdn.zizzs.com/1722913372240%E9%99%84%E4%BB%B61-4.pdf#page=71)
+- **National · Third Prize** · 9th China Undergraduate Life Sciences Contest — Scientific Inquiry · Cigarette butt toxicity and resting-site preferences in land snails [Award list](https://life.scau.edu.cn/_upload/article/files/83/ea/8870fe3245748b6d772f3d0646f7/6bffb4f8-8986-469a-9061-10d371215a67.pdf#page=152)
+- **University · Gold** · 12th Challenge Cup Business Plan Competition · Zhengzhou University — Biological detoxification and reuse of cigarette butts · Project lead [Campus finals](https://www.zzu.edu.cn/info/1217/83074.htm)
+- **University · Silver** · 12th Challenge Cup Business Plan Competition · Zhengzhou University — Lijianmei · Diagnostic testing · Second project lead
+- **University · First Prize** · 14th National College Student E-Commerce Innovation, Creativity and Entrepreneurship Challenge — Zhengzhou University round · Ruisai Huanke · Team captain
+- **First Prize** · Winter Social Practice Program · Zhengzhou University — Exploring the history of Muye
+- **Second Prize** · Winter Social Practice Program · Zhengzhou University — Tracing changes in my hometown
+
+### 2023
+
+- **Merit Award** · 10th Henan Youth Innovation and Entrepreneurship Competition — Lijianmei · Henan Province
+- **Second Class** · Outstanding Student Scholarship · Zhengzhou University — Academic year 2022–2023
+- **Second Prize** · Winter Social Practice Program · Zhengzhou University — Community history project at Huixian Martyrs’ Cemetery
+- **First Prize** · Zhengzhou University · Civic Education Project — “Against the Flow” · Fall 2022, awarded March 2023
+
+### Undergraduate
+
+- Alumni Scholarship · School of Life Sciences — Zhengzhou University · 2021–2025
+
+### Before 2023
+
+- National Encouragement Scholarship — 2022 · Academic year 2021–2022
+- **First Class** · Outstanding Student Scholarship · Zhengzhou University — 2021
+
+### Undergraduate research
+
+- **2023–2024** · Henan Undergraduate Innovation and Entrepreneurship Training Program. Excellent rating at completion for a study of gut and soil microbes and cigarette butt toxicity in earthworms.
+
+## Chinese utility model patents
+
+Granted to Zhengzhou University. Google Patents reports that all three grants lapsed for non-payment of annual fees. For current legal status, consult the CNIPA register.
+
+- [CN221082447U](https://patents.google.com/patent/CN221082447U/en) · Experimental snail rearing box · First-listed inventor · Filed 2023-11-21 · Granted 2024-06-07
+- [CN221010229U](https://patents.google.com/patent/CN221010229U/en) · Laboratory imaging device with a measuring function · Second-listed inventor · Filed 2023-10-20 · Granted 2024-05-24
+- [CN220936339U](https://patents.google.com/patent/CN220936339U/en) · Polyhedral apparatus for testing snail resting-site preferences · Second-listed inventor · Filed 2023-10-20 · Granted 2024-05-14
+
 
 ## Public software and data resources
 

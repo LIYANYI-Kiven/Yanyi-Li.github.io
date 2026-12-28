@@ -1,0 +1,79 @@
+/* Profile links and chronological honors. Keep the list available in print and without JS. */
+.scholar-links,.award-jump{display:flex;align-items:center;flex-wrap:wrap;gap:5px 19px}
+.scholar-links{margin-top:16px;font-size:12px;line-height:1.7;font-weight:600}
+.scholar-links a,.jump-patents,.grant-number,.evidence{color:var(--accent);text-underline-offset:4px;text-decoration-thickness:1px}
+.scholar-links a{white-space:nowrap;padding:4px 0}
+.scholar-links span,.evidence span,.grant-number span{font-size:.92em;font-weight:400}
+.scholar-links a:hover,.jump-patents:hover,.grant-number:hover,.evidence:hover{text-decoration:underline}
+.scholar-links a:focus-visible,.record-block a:focus-visible,.grant a:focus-visible,.prior-awards summary:focus-visible{outline:2px solid var(--accent);outline-offset:4px;border-radius:2px}
+.award-jump{font-size:13px;font-weight:600}
+.honor-year,.prior-awards,.student-project{display:grid;grid-template-columns:clamp(145px,16vw,185px) minmax(0,1fr);gap:16px;align-items:start;border-top:1px solid var(--line);scroll-margin-top:14px}
+.honor-year>h3,.student-project>span,.prior-awards summary{margin:0;padding-top:20px;font:500 16px/1.4 var(--mono);letter-spacing:-.04em;color:var(--accent)}
+.honor-year>h3{position:sticky;top:92px}
+.honor-list,.cv-section .honor-list{padding:0;margin:0;list-style:none;min-width:0}
+.honor-list .distinction,.student-project{font-size:14px;color:var(--ink);line-height:1.55}
+.distinction{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:baseline;gap:20px;padding:17px 0;break-inside:avoid}
+.distinction+.distinction{border-top:1px solid var(--line)}
+.distinction strong,.student-project strong{font-weight:600}
+.distinction-detail,.student-project p,.cv-section .student-project p,.legal-note,.cv-section .legal-note{font-size:13px;line-height:1.65;color:var(--muted);margin:4px 0 0}
+.distinction-detail{display:inline-block;max-width:100%}
+.honor-level{font-size:12px;color:var(--accent);font-weight:600;white-space:nowrap}
+.evidence{font-size:12px;white-space:nowrap;margin-left:5px}
+.prior-awards{display:block;padding-bottom:14px}
+.prior-awards summary{cursor:pointer;padding:15px 0 3px;font:600 13px/1.5 var(--sans);letter-spacing:normal}
+.prior-awards[open] .honor-list{padding-left:calc(clamp(145px,16vw,185px) + 16px)}
+.student-project{padding:20px 0;border-bottom:1px solid var(--line)}
+.student-project>span{padding:0}
+.record-block,.patent-block{scroll-margin-top:14px}
+.grant-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.grant{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:16px;background:var(--surface);padding:22px 23px 18px;color:var(--ink);min-width:0;break-inside:avoid}
+.grant-meta{font-size:12px;font-weight:600;color:var(--accent);line-height:1.4}
+.grant h3{font-size:16px;line-height:1.5;font-weight:600;margin:12px 0 20px;overflow-wrap:anywhere}
+.grant dl{margin:auto 0 14px}
+.grant dl>div{display:flex;align-items:baseline;justify-content:space-between;gap:5px;padding:3px 0}
+.grant dt{color:var(--muted);font-size:12px}
+.grant dd{margin:0;font:12px/1.5 var(--mono)}
+.grant-number{padding-top:13px;border-top:1px solid var(--line);font:500 13px/1.5 var(--mono);display:flex;justify-content:space-between}
+.legal-note,.cv-section .legal-note{margin-top:15px;font-size:12px}
+.cv-section .honor-year,.cv-section .student-project{grid-template-columns:132px minmax(0,1fr)}
+.cv-section .honor-year h3,.cv-section .student-project>span{font-size:13px;padding-top:14px}
+.cv-section .distinction{padding:12px 0;font-size:13px}
+.cv-section .student-project>span{padding-top:0}
+.cv-section .grant{padding:15px}
+.cv-section .grant h3{font-size:14px}
+.cv-section .grant dl>div{flex-wrap:wrap}
+@media(max-width:870px){
+  .honor-year,.student-project,.cv-section .honor-year,.cv-section .student-project{grid-template-columns:minmax(0,1fr);gap:0}
+  .honor-year>h3{position:static}
+  .prior-awards[open] .honor-list{padding:0}
+  .honor-list .distinction:first-child{padding-top:10px}
+  .student-project>span,.cv-section .student-project>span{margin:0 0 8px}
+  .grant-list{grid-template-columns:1fr}
+  .grant h3{margin:8px 0 12px}
+  .grant{padding:18px 20px}
+  .award-jump{margin-top:16px}
+  .record-block .section-head{display:block}
+}
+@media(max-width:650px){
+  .scholar-links{gap:0 16px;margin-top:15px}
+  .scholar-links a{padding:6px 0}
+  .honor-list .distinction{display:flex;align-items:flex-start;flex-direction:column-reverse;gap:5px;padding:14px 0}
+  .record-block,.patent-block,.honor-year{scroll-margin-top:43px}
+  .honor-level,.distinction-detail,.cv-section .distinction-detail{font-size:12px}
+  .cv-section .honor-year h3,.honor-year h3{font-size:16px}
+}
+@media print{
+  .award-jump,.reading-progress,.glass-header{display:none}
+  .reveal,.record-block,.patent-block{opacity:1!important;transform:none!important}
+  .honor-year>h3{position:static}
+  .grant-list{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .cv-section,.grant{box-shadow:none;background:none}
+  .honor-list .distinction,.cv-section .distinction{padding:6px 0}
+  .grant-list,.student-project{break-inside:avoid}
+  .honor-year h3,.record-block h2,.patent-block h2{break-after:avoid}
+}
+.award-jump a{color:var(--accent);padding:7px 0}
+.jump-year{font:500 13px/1.5 var(--mono)}
+.jump-year:hover{text-decoration:underline;text-underline-offset:4px}
+.award-jump a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+@media(max-width:650px){.award-jump{gap:3px 16px}}

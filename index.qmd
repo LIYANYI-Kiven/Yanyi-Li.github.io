@@ -15,7 +15,7 @@ I study plant protein glycosylation and other post-translational modifications, 
 - [Academic email](mailto:liyanyi25@mails.ucas.ac.cn)
 - [GitHub](https://github.com/LIYANYI-Kiven)
 
-[OpenReview](https://openreview.net/profile?id=%7E%E6%9D%8E%E5%BD%A6%E8%AF%921) · [ORCID](https://orcid.org/0009-0007-4513-4685) · [ICML conference](https://icml.cc/) · [ICML collection](https://github.com/LIYANYI-Kiven/ICML-Papers-2025-2026)
+[OpenReview](https://openreview.net/profile?id=%7E%E6%9D%8E%E5%BD%A6%E8%AF%921) · [ORCID](https://orcid.org/0009-0007-4513-4685)
 
 ## Research interests
 
@@ -39,7 +39,6 @@ This is an evolving research framework; individual components are at different s
 - [PyMOL Interface Figure](https://github.com/LIYANYI-Kiven/pymol-interface-figure) — Open-source protein interaction visualization and contact-auditing framework.
 - [plant2human](https://github.com/LIYANYI-Kiven/plant2human) — Adapted cross-species protein structural similarity search workflow, based on an upstream open-source project.
 - [PubMed AI](https://github.com/LIYANYI-Kiven/pubmed_AI) — Literature retrieval and AI-assisted abstract screening.
-- [ICML Papers & Abstracts 2025–2026](https://github.com/LIYANYI-Kiven/ICML-Papers-2025-2026) — Initial collection of 9,882 official PMLR proceedings records and abstracts from ICML 2025–2026.
 
 ## Honors & awards
 
@@ -104,7 +103,6 @@ Granted to Zhengzhou University. Google Patents reports that all three grants la
 - **PlantGlycoDB:** repository snapshot includes 30,926 protein records, 31,601 evidence records, 20,193 structure files and 21,541 PPI network records.
 - **Plant GH–glycopeptide docking:** private archive of 2,152 ZDOCK runs across 430 plant GH structures.
 - **Rice & Crop Research Resource Catalogue:** 532 entries.
-- **ICML Papers & Abstracts:** 9,882 official PMLR records from ICML 2025–2026.
 
 ## Working doctoral research theme
 

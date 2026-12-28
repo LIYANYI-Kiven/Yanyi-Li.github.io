@@ -14,7 +14,7 @@ Related computational interests include cross-species structural similarity sear
 - **PlantGlyco Evidence RAG:** an in-development evidence retrieval and question-answering system for plant glycosylation literature.
 - **Rice & crop research resources:** a public catalogue of datasets, databases, tools and platforms.
 - **Structural workflows:** cross-species Foldseek searches, protein-interface analysis and glycopeptide docking.
-- **Open tools:** PyMOL Interface Figure, PubMed AI and an ICML proceedings metadata collection.
+- **Open tools:** PyMOL Interface Figure and PubMed AI.
 
 ## What I write about
 

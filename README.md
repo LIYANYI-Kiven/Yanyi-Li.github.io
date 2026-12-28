@@ -14,7 +14,7 @@ Supervisors: Professor Jiayang Li and Professor Xilong Li
 - **Research outputs:** https://liyanyi-kiven.github.io/Yanyi-Li.github.io/publications.html
 - **Research blog:** https://liyanyi-kiven.github.io/Yanyi-Li.github.io/blog/
 
-[OpenReview](https://openreview.net/profile?id=%7E%E6%9D%8E%E5%BD%A6%E8%AF%921) · [ORCID](https://orcid.org/0009-0007-4513-4685) · [ICML conference](https://icml.cc/) · [ICML collection](https://github.com/LIYANYI-Kiven/ICML-Papers-2025-2026)
+[OpenReview](https://openreview.net/profile?id=%7E%E6%9D%8E%E5%BD%A6%E8%AF%921) · [ORCID](https://orcid.org/0009-0007-4513-4685)
 
 ## Research profile
 
@@ -33,7 +33,6 @@ Plant protein glycosylation and other post-translational modifications; O-glycos
 | PyMOL Interface Figure | Protein-interface visualization with 12 style presets, seven interaction classes, independent bond audits, 40 tests and PNG/TIFF/PDF/SVG export | Public |
 | plant2human | Foldseek-based cross-species structure search workflow adaptation; upstream attribution retained | Public fork |
 | PubMed AI | PubMed, Crossref and LitSense retrieval with AI-assisted screening | Public |
-| ICML Papers & Abstracts 2025–2026 | 9,882 official PMLR main-conference records and abstracts | Public |
 | Biomni Skills Catalog | Community fork of a biomedical AI workflow and HPC skills catalogue | Public fork |
 | Project Constraint Design | Project scope, logs, memory index and long-term constraints for AI-assisted coding | Public |
 
@@ -107,7 +106,6 @@ Granted to Zhengzhou University. Google Patents reports that all three grants la
 - [PyMOL Interface Figure](https://github.com/LIYANYI-Kiven/pymol-interface-figure)
 - [plant2human](https://github.com/LIYANYI-Kiven/plant2human) — adapted fork; upstream workflow paper authorship is not claimed.
 - [PubMed AI](https://github.com/LIYANYI-Kiven/pubmed_AI)
-- [ICML Papers & Abstracts 2025–2026](https://github.com/LIYANYI-Kiven/ICML-Papers-2025-2026)
 - [Biomni Skills Catalog](https://github.com/LIYANYI-Kiven/biomni-skills-catalog) — community fork.
 - [Project Constraint Design](https://github.com/LIYANYI-Kiven/project-constraint-design)
 

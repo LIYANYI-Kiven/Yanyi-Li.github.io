@@ -11,7 +11,7 @@ title: "学术简历 | 李彦诒"
 
 [学术邮箱](mailto:liyanyi25@mails.ucas.ac.cn) · [GitHub](https://github.com/LIYANYI-Kiven) · [个人主页](https://liyanyi-kiven.github.io/Yanyi-Li.github.io/)
 
-[OpenReview](https://openreview.net/profile?id=%7E%E6%9D%8E%E5%BD%A6%E8%AF%921) · [ORCID](https://orcid.org/0009-0007-4513-4685) · [ICML 官网](https://icml.cc/) · [ICML 论文库](https://github.com/LIYANYI-Kiven/ICML-Papers-2025-2026)
+[OpenReview](https://openreview.net/profile?id=%7E%E6%9D%8E%E5%BD%A6%E8%AF%921) · [ORCID](https://orcid.org/0009-0007-4513-4685)
 
 ## 个人简介
 
@@ -42,7 +42,6 @@ title: "学术简历 | 李彦诒"
 - **plant2human：** 基于 Foldseek 的跨物种结构相似性搜索工作流适配。
 - **PyMOL Interface Figure：** 蛋白质互作界面可视化、残基标注与接触审查框架。
 - **PubMed AI：** PubMed、Crossref、LitSense 文献检索与 AI 辅助筛选。
-- **ICML Papers & Abstracts 2025–2026：** 9,882 条官方 PMLR 主会论文记录与摘要。
 - **糖基转移酶工程：** 计算突变筛选与糖链底物识别研究。
 
 ## 荣誉与奖项

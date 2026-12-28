@@ -12,7 +12,7 @@ Academic email: [liyanyi25@mails.ucas.ac.cn](mailto:liyanyi25@mails.ucas.ac.cn)
 GitHub: [LIYANYI-Kiven](https://github.com/LIYANYI-Kiven)  
 Website: [Academic homepage](https://liyanyi-kiven.github.io/Yanyi-Li.github.io/)
 
-[OpenReview](https://openreview.net/profile?id=%7E%E6%9D%8E%E5%BD%A6%E8%AF%921) · [ORCID](https://orcid.org/0009-0007-4513-4685) · [ICML conference](https://icml.cc/) · [ICML collection](https://github.com/LIYANYI-Kiven/ICML-Papers-2025-2026)
+[OpenReview](https://openreview.net/profile?id=%7E%E6%9D%8E%E5%BD%A6%E8%AF%921) · [ORCID](https://orcid.org/0009-0007-4513-4685)
 
 ## Profile
 
@@ -99,7 +99,6 @@ Granted to Zhengzhou University. Google Patents reports that all three grants la
 - **PyMOL Interface Figure:** publication-figure framework with 12 style presets, seven geometry-based interaction classes, independent chemical-bond auditing, 40 unit tests and PNG/TIFF/PDF/SVG export.
 - **plant2human:** Adapted workflow for cross-species protein structural similarity search, based on an upstream open-source project.
 - **PubMed AI:** Literature retrieval and AI-assisted abstract screening workflow.
-- **ICML Papers & Abstracts 2025–2026:** Initial collection of 9,882 official PMLR main-conference records and abstracts (3,330 ICML 2025; 6,552 ICML 2026).
 - **Plant GH–glycopeptide docking screen:** Private archive of 2,152 ZDOCK runs across 430 plant GH structures, including holo/apo comparisons.
 - **LFNG glycosyltransferase engineering:** Computational mutation prioritization to explore altered glycan-substrate recognition while retaining enzymatic activity.
 
@@ -111,7 +110,6 @@ Computational discovery and experimental validation of plant protein glycosylati
 
 - **PlantGlycoDB:** repository snapshot includes 30,926 protein records, 31,601 evidence records, 20,193 3D structure files and 21,541 PPI network records.
 - **Rice & Crop Research Resource Catalogue:** 532 entries: 454 datasets, 55 databases, 21 tools and 2 platforms/standards.
-- **ICML corpus:** 9,882 official PMLR main-conference records from 2025–2026.
 
 ## Methods & technical interests
 

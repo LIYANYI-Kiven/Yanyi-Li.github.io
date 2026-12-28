@@ -159,12 +159,12 @@ main{max-width:1160px;margin:auto;padding:38px 30px 80px}.hero{min-height:490px;
 .scholar-links a{display:inline-flex;gap:6px;align-items:center}
 .scholar-links a span,.focus-no,.step-no,.project-index,.card-no,.section-kicker,.post-date{color:var(--detail)}
 .hero:after{opacity:.32}
-.header-actions{flex:none}
+.header-actions{flex:none;position:relative;z-index:2}
 :root[data-theme=dark] .portrait-glass:before{opacity:.23}
 :root[data-theme=dark] .portrait-glass:after{opacity:.4}
 @media print{:root[data-theme]{--paper:white;--solid:white;--surface:white;--ink:black;--muted:#272727;--soft:#444;--accent:#222;--detail:#333;--wash:white;--bloom:white;--line:#ddd;--glass:white;color-scheme:light}}
 /* Appearance control and non-modal popover */
-.appearance{position:relative;flex-shrink:0}
+.appearance{position:relative;flex-shrink:0;z-index:1}
 .appearance [data-theme-toggle]{
   display:flex;align-items:center;justify-content:center;gap:8px;border-radius:24px;
   color:var(--accent);width:60px;padding:0 10px
@@ -175,7 +175,7 @@ main{max-width:1160px;margin:auto;padding:38px 30px 80px}.hero{min-height:490px;
 .appearance [aria-expanded=true] svg:last-child{transform:rotate(180deg)}
 .color-dot{position:absolute;top:7px;left:25px;width:8px;height:8px;border-radius:50%;background:var(--detail);border:1.5px solid var(--solid)}
 #appearance-panel{
-  position:absolute;top:calc(100% + 13px);right:0;width:min(346px,calc(100vw - 32px));
+  position:absolute;top:calc(100% + 13px);right:0;width:min(346px,calc(100vw - 50px));
   padding:15px 17px 19px;border:1px solid var(--line);border-radius:20px;color:var(--ink);
   background:var(--solid);box-shadow:0 15px 50px -10px rgba(0,0,0,.2),0 3px 10px rgba(0,0,0,.05);
   max-height:calc(100dvh - 86px);overflow:auto;overscroll-behavior:contain;
@@ -232,7 +232,7 @@ main{max-width:1160px;margin:auto;padding:38px 30px 80px}.hero{min-height:490px;
   .appearance label>span{min-height:44px}.appearance-heading button{width:36px;height:36px}
   .hero-actions{gap:8px}.hero-actions .button{padding:10px 13px}
 }
-@media(max-width:365px){
+@media(max-width:410px){
   .brand-copy small{letter-spacing:.05em;font-size:8px}
   #appearance-panel{padding:12px}.palette-options{gap:6px}
   .palette-options label>span{gap:5px;padding:5px;font-size:11px}

@@ -8,7 +8,7 @@
     ['dark', label('深色', 'Dark'), '<path d="M21 14A9 9 0 0 1 10 3a9 9 0 1 0 11 11Z"/>'],
     ['system', label('跟随系统', 'System'), '<rect x="2.5" y="4" width="19" height="13" rx="2"/><path d="M12 17v3m-4 0h8"/>']
   ];
-  const palettes = [
+  const originals = [
     ['leaf', label('叶绿素', 'Chlorophyll')],
     ['cobalt', label('钴蓝', 'Cobalt')],
     ['graphite', label('石墨银', 'Graphite')],
@@ -16,6 +16,20 @@
     ['amber', label('琥珀纸', 'Amber')],
     ['mist', label('雾蓝', 'Blue mist')]
   ];
+  // Preserve the previous default and saved palette identifiers.
+  const landscapes = [
+    ['seasalt', label('薄荷海盐蓝', 'Sea Salt Mint')],
+    ['lagoon', label('珊瑚浅湾', 'Coral Bay')],
+    ['dusk', label('鸢尾晚霞', 'Iris Sunset')],
+    ['sage', label('鼠尾草杏', 'Sage Apricot')]
+  ];
+  const journals = [
+    ['npg', label('靛蓝朱砂', 'Indigo & Red'), 'NPG'],
+    ['lancet', label('冰川湖蓝', 'Glacier Blue'), 'Lancet'],
+    ['nejm', label('孔雀金', 'Teal & Gold'), 'NEJM'],
+    ['jama', label('赤陶烟灰', 'Clay & Ash'), 'JAMA']
+  ];
+  const palettes = [...originals, ...landscapes, ...journals];
   const storageKeys = { mode:'ly-theme', palette:'ly-palette' };
   const read = (key, options) => {
     try {
@@ -63,13 +77,22 @@
     const choice = (key, value, text, art) =>
       '<label><input type="radio" name="' + key + '" value="' + value + '"><span>' + art + '<span>' + text + '</span>' +
       (key === 'palette' ? tick : '') + '</span></label>';
+    // Every group shares a single native radio name. Arrows traverse all colors.
+    const group = (heading, rows) =>
+      '<div class="palette-group" role="group" aria-label="' + heading + '">' +
+      '<div class="palette-heading" aria-hidden="true">' + heading + '</div><div class="palette-options">' +
+      rows.map(([v, n, reference]) => choice('palette', v,
+        n + (reference ? '<small>' + reference + '</small>' : ''),
+        '<i aria-hidden="true" data-swatch="' + v + '"></i>')).join('') + '</div></div>';
     panel.innerHTML =
       '<div class="appearance-heading"><strong>' + label('外观', 'Appearance') + '</strong><button type="button" aria-label="' +
       label('关闭外观设置', 'Close appearance') + '">' + icon('<path d="m6 6 12 12M6 18 18 6"/>') + '</button></div>' +
       '<fieldset><legend>' + label('显示模式', 'Display mode') + '</legend><div class="mode-options">' +
       modes.map(([v, n, g]) => choice('mode', v, n, icon(g))).join('') + '</div></fieldset>' +
-      '<fieldset><legend>' + label('网站配色', 'Color palette') + '</legend><div class="palette-options">' +
-      palettes.map(([v, n]) => choice('palette', v, n, '<i aria-hidden="true" data-swatch="' + v + '"></i>')).join('') + '</div></fieldset>';
+      '<fieldset><legend class="palette-legend">' + label('网站配色', 'Color palette') + '</legend>' +
+      group(label('自然色谱', 'Landscapes'), landscapes) +
+      group(label('期刊灵感', 'Journal-inspired'), journals) +
+      group(label('经典配色', 'Classics'), originals) + '</fieldset>';
     holder.append(panel);
     apply();
 
@@ -81,8 +104,18 @@
     trigger.addEventListener('click', () => {
       if (!panel.hidden) return close();
       panel.hidden = false;
+      panel.scrollTop = 0;
       trigger.setAttribute('aria-expanded','true');
       panel.querySelector('input:checked').focus({preventScroll:true});
+    });
+    // In short viewports keep the active radio in view below the sticky controls.
+    panel.addEventListener('focusin', ({target}) => {
+      if (!target.matches('input[type=radio]')) return;
+      const rect = target.getBoundingClientRect();
+      const box = panel.getBoundingClientRect();
+      const top = panel.querySelector('.appearance-heading').getBoundingClientRect().bottom + 6;
+      if (rect.top < top) panel.scrollTop -= top - rect.top;
+      else if (rect.bottom > box.bottom - 6) panel.scrollTop += rect.bottom - box.bottom + 6;
     });
     panel.querySelector('button').addEventListener('click', () => close(true));
     panel.addEventListener('change', ({target}) => {

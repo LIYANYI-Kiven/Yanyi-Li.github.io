@@ -21,13 +21,26 @@
     ['seasalt', label('薄荷海盐蓝', 'Sea Salt Mint')],
     ['lagoon', label('珊瑚浅湾', 'Coral Bay')],
     ['dusk', label('鸢尾晚霞', 'Iris Sunset')],
-    ['sage', label('鼠尾草杏', 'Sage Apricot')]
+    ['sage', label('鼠尾草杏', 'Sage Apricot')],
+    ['peony', label('桃花晨雾', 'Peach Mist')],
+    ['aurora', label('松林极光', 'Pine Aurora')],
+    ['citrus', label('蜜柑落日', 'Citrus Sun')],
+    ['wisteria', label('月光藤萝', 'Moon Wisteria')]
   ];
   const journals = [
     ['npg', label('靛蓝朱砂', 'Indigo & Red'), 'NPG'],
     ['lancet', label('冰川湖蓝', 'Glacier Blue'), 'Lancet'],
     ['nejm', label('孔雀金', 'Teal & Gold'), 'NEJM'],
-    ['jama', label('赤陶烟灰', 'Clay & Ash'), 'JAMA']
+    ['jama', label('赤陶烟灰', 'Clay & Ash'), 'JAMA'],
+    ['aaas', label('松石莓红', 'Teal & Berry'), 'AAAS'],
+    ['bmj', label('兰紫青柠', 'Violet & Lime'), 'BMJ'],
+    ['jco', label('深海鎏金', 'Navy & Gold'), 'JCO'],
+    ['frontiers', label('梅紫橘光', 'Plum & Zest'), 'Frontiers']
+  ];
+  const collections = [
+    [label('自然色谱', 'Nature'), landscapes],
+    [label('期刊灵感', 'Journals'), journals],
+    [label('经典配色', 'Classics'), originals]
   ];
   const palettes = [...originals, ...landscapes, ...journals];
   const storageKeys = { mode:'ly-theme', palette:'ly-palette' };
@@ -77,23 +90,50 @@
     const choice = (key, value, text, art) =>
       '<label><input type="radio" name="' + key + '" value="' + value + '"><span>' + art + '<span>' + text + '</span>' +
       (key === 'palette' ? tick : '') + '</span></label>';
-    // Every group shares a single native radio name. Arrows traverse all colors.
-    const group = (heading, rows) =>
-      '<div class="palette-group" role="group" aria-label="' + heading + '">' +
-      '<div class="palette-heading" aria-hidden="true">' + heading + '</div><div class="palette-options">' +
+    const section = ([, rows], index) =>
+      '<div role="tabpanel" id="colors-' + index + '" aria-labelledby="collection-' + index + '" hidden>' +
+      '<div class="palette-options">' +
       rows.map(([v, n, reference]) => choice('palette', v,
         n + (reference ? '<small>' + reference + '</small>' : ''),
         '<i aria-hidden="true" data-swatch="' + v + '"></i>')).join('') + '</div></div>';
+    const tab = ([heading], index) =>
+      '<button type="button" role="tab" id="collection-' + index + '" aria-controls="colors-' + index +
+      '" aria-selected="false" tabindex="-1">' + heading + '</button>';
     panel.innerHTML =
       '<div class="appearance-heading"><strong>' + label('外观', 'Appearance') + '</strong><button type="button" aria-label="' +
       label('关闭外观设置', 'Close appearance') + '">' + icon('<path d="m6 6 12 12M6 18 18 6"/>') + '</button></div>' +
       '<fieldset><legend>' + label('显示模式', 'Display mode') + '</legend><div class="mode-options">' +
       modes.map(([v, n, g]) => choice('mode', v, n, icon(g))).join('') + '</div></fieldset>' +
       '<fieldset><legend class="palette-legend">' + label('网站配色', 'Color palette') + '</legend>' +
-      group(label('自然色谱', 'Landscapes'), landscapes) +
-      group(label('期刊灵感', 'Journal-inspired'), journals) +
-      group(label('经典配色', 'Classics'), originals) + '</fieldset>';
+      '<div class="palette-tabs" role="tablist" aria-label="' + label('配色分类', 'Collections') + '">' +
+      collections.map(tab).join('') + '</div>' + collections.map(section).join('') + '</fieldset>';
     holder.append(panel);
+    const tabs = [...panel.querySelectorAll('[role=tab]')];
+    const sections = [...panel.querySelectorAll('[role=tabpanel]')];
+    function selectCollection(index) {
+      tabs.forEach((tab, i) => {
+        const active = i === index;
+        tab.setAttribute('aria-selected', String(active));
+        tab.tabIndex = active ? 0 : -1;
+        sections[i].hidden = !active;
+        // Keep native radio navigation inside the visible collection.
+        for (const radio of sections[i].querySelectorAll('input')) radio.disabled = !active;
+      });
+    }
+    function selectedCollection() {
+      return collections.findIndex(([, rows]) => rows.some(([key]) => key === settings.palette));
+    }
+    tabs.forEach((tab, i) => {
+      tab.addEventListener('click', () => selectCollection(i));
+      tab.addEventListener('keydown', event => {
+        const next = {ArrowLeft:(i + tabs.length - 1) % tabs.length,
+          ArrowRight:(i + 1) % tabs.length, Home:0, End:tabs.length - 1}[event.key];
+        if (next === undefined) return;
+        event.preventDefault();
+        selectCollection(next);
+        tabs[next].focus();
+      });
+    });
     apply();
 
     const close = (restore = false) => {
@@ -103,6 +143,7 @@
     };
     trigger.addEventListener('click', () => {
       if (!panel.hidden) return close();
+      selectCollection(selectedCollection());
       panel.hidden = false;
       panel.scrollTop = 0;
       trigger.setAttribute('aria-expanded','true');
@@ -117,7 +158,7 @@
       if (rect.top < top) panel.scrollTop -= top - rect.top;
       else if (rect.bottom > box.bottom - 6) panel.scrollTop += rect.bottom - box.bottom + 6;
     });
-    panel.querySelector('button').addEventListener('click', () => close(true));
+    panel.querySelector('.appearance-heading button').addEventListener('click', () => close(true));
     panel.addEventListener('change', ({target}) => {
       if (!target.matches('input[type=radio]')) return;
       settings[target.name] = target.value;
@@ -139,6 +180,7 @@
       if (event.key !== null && !Object.values(storageKeys).includes(event.key)) return;
       settings.mode = read('mode', modes);
       settings.palette = read('palette', palettes);
+      if (!panel.hidden && !panel.contains(document.activeElement)) selectCollection(selectedCollection());
       apply();
     });
   });

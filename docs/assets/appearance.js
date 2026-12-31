@@ -37,12 +37,21 @@
     ['jco', label('深海鎏金', 'Navy & Gold'), 'JCO'],
     ['frontiers', label('梅紫橘光', 'Plum & Zest'), 'Frontiers']
   ];
+  const figures = [
+    ['fig-original', label('原图海蓝', 'Figure Blue')],
+    ['fig-frost', label('冰湖桃杏', 'Ice & Apricot')],
+    ['fig-tide', label('深潮琥珀', 'Tide & Amber')],
+    ['fig-grove', label('松针野莓', 'Pine & Berry')],
+    ['fig-lilac', label('藤萝柚光', 'Lilac & Citrus')],
+    ['fig-print', label('靛蓝朱橙', 'Ink & Vermilion')]
+  ];
   const collections = [
     [label('自然色谱', 'Nature'), landscapes],
     [label('期刊灵感', 'Journals'), journals],
+    [label('论文配色', 'Figures'), figures],
     [label('经典配色', 'Classics'), originals]
   ];
-  const palettes = [...originals, ...landscapes, ...journals];
+  const palettes = [...originals, ...landscapes, ...journals, ...figures];
   const storageKeys = { mode:'ly-theme', palette:'ly-palette' };
   const read = (key, options) => {
     try {
@@ -108,6 +117,16 @@
       '<div class="palette-tabs" role="tablist" aria-label="' + label('配色分类', 'Collections') + '">' +
       collections.map(tab).join('') + '</div>' + collections.map(section).join('') + '</fieldset>';
     holder.append(panel);
+    const figurePanel = panel.querySelector('[data-swatch^="fig-"]').closest('[role=tabpanel]');
+    const studio = document.getElementById('figure-palettes');
+    if (studio) {
+      const link = document.createElement('a');
+      link.className = 'figure-jump';
+      link.href = '#figure-palettes';
+      link.textContent = label('预览图表与复制色值 ↓', 'Preview figures & copy colors ↓');
+      link.addEventListener('click', () => { close(); studio.focus({preventScroll:true}); });
+      figurePanel.append(link);
+    }
     const tabs = [...panel.querySelectorAll('[role=tab]')];
     const sections = [...panel.querySelectorAll('[role=tabpanel]')];
     function selectCollection(index) {
@@ -159,12 +178,21 @@
       else if (rect.bottom > box.bottom - 6) panel.scrollTop += rect.bottom - box.bottom + 6;
     });
     panel.querySelector('.appearance-heading button').addEventListener('click', () => close(true));
-    panel.addEventListener('change', ({target}) => {
-      if (!target.matches('input[type=radio]')) return;
-      settings[target.name] = target.value;
-      try { localStorage.setItem(storageKeys[target.name], target.value); } catch (_) {}
+    function saveChoice(name, value) {
+      settings[name] = value;
+      try { localStorage.setItem(storageKeys[name], value); } catch (_) {}
       apply();
+    }
+    panel.addEventListener('change', ({target}) => {
+      if (target.matches('input[type=radio]')) saveChoice(target.name, target.value);
     });
+    if (studio) {
+      studio.addEventListener('apply-figure-palette', ({detail}) => {
+        if (figures.some(([id]) => id === detail)) saveChoice('palette', detail);
+      });
+      // Reuse the translated choices and their ink swatches as the single source of truth.
+      studio.dispatchEvent(new CustomEvent('figure-options', {detail:figures}));
+    }
     document.addEventListener('keydown', event => {
       if (event.key === 'Escape' && !panel.hidden) { event.preventDefault(); close(true); }
     });

@@ -45,13 +45,22 @@
     ['fig-lilac', label('藤萝柚光', 'Lilac & Citrus')],
     ['fig-print', label('靛蓝朱橙', 'Ink & Vermilion')]
   ];
+  const cns = [
+    ['cns-cell-reef', label('海松珊瑚', 'Reef'), 'Cell'],
+    ['cns-cell-iris', label('紫堇青瓷', 'Iris'), 'Cell'],
+    ['cns-nature-cobalt', label('钴蓝朱红', 'Cobalt'), 'Nature'],
+    ['cns-nature-estuary', label('青屿沙金', 'Estuary'), 'Nature'],
+    ['cns-science-orbit', label('墨蓝焰橙', 'Orbit'), 'Science'],
+    ['cns-science-pulse', label('湖蓝莓红', 'Pulse'), 'Science']
+  ];
   const collections = [
     [label('自然色谱', 'Nature'), landscapes],
     [label('期刊灵感', 'Journals'), journals],
     [label('论文配色', 'Figures'), figures],
+    ['CNS', cns],
     [label('经典配色', 'Classics'), originals]
   ];
-  const palettes = [...originals, ...landscapes, ...journals, ...figures];
+  const palettes = [...originals, ...landscapes, ...journals, ...figures, ...cns];
   const storageKeys = { mode:'ly-theme', palette:'ly-palette' };
   const read = (key, options) => {
     try {
@@ -72,7 +81,8 @@
     root.dataset.palette = palette;
     if (!trigger) return;
     const [, modeName, glyph] = modes.find(([id]) => id === mode);
-    const name = palettes.find(([id]) => id === palette)[1];
+    const [,title,reference] = palettes.find(([id]) => id === palette);
+    const name = palette.startsWith('cns-') ? reference + ' · ' + title : title;
     trigger.innerHTML = icon(glyph) + '<span class="color-dot" aria-hidden="true"></span>' + icon('<path d="m6 9 6 6 6-6"/>');
     trigger.title = label('外观与配色', 'Appearance') + ' · ' + modeName + ' · ' + name;
     trigger.setAttribute('aria-label', trigger.title);
@@ -117,15 +127,18 @@
       '<div class="palette-tabs" role="tablist" aria-label="' + label('配色分类', 'Collections') + '">' +
       collections.map(tab).join('') + '</div>' + collections.map(section).join('') + '</fieldset>';
     holder.append(panel);
-    const figurePanel = panel.querySelector('[data-swatch^="fig-"]').closest('[role=tabpanel]');
     const studio = document.getElementById('figure-palettes');
     if (studio) {
       const link = document.createElement('a');
       link.className = 'figure-jump';
       link.href = '#figure-palettes';
       link.textContent = label('预览图表与复制色值 ↓', 'Preview figures & copy colors ↓');
-      link.addEventListener('click', () => { close(); studio.focus({preventScroll:true}); });
-      figurePanel.append(link);
+      link.addEventListener('click', () => {
+        const index = tabs.findIndex(t => t.getAttribute('aria-selected') === 'true');
+        studio.dispatchEvent(new CustomEvent('browse-figures', {detail:index}));
+        close(); studio.focus({preventScroll:true});
+      });
+      panel.append(link);
     }
     const tabs = [...panel.querySelectorAll('[role=tab]')];
     const sections = [...panel.querySelectorAll('[role=tabpanel]')];
@@ -188,10 +201,10 @@
     });
     if (studio) {
       studio.addEventListener('apply-figure-palette', ({detail}) => {
-        if (figures.some(([id]) => id === detail)) saveChoice('palette', detail);
+        if (palettes.some(([id]) => id === detail)) saveChoice('palette', detail);
       });
       // Reuse the translated choices and their ink swatches as the single source of truth.
-      studio.dispatchEvent(new CustomEvent('figure-options', {detail:figures}));
+      studio.dispatchEvent(new CustomEvent('figure-options', {detail:collections}));
     }
     document.addEventListener('keydown', event => {
       if (event.key === 'Escape' && !panel.hidden) { event.preventDefault(); close(true); }

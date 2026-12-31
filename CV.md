@@ -16,7 +16,7 @@ Website: [Academic homepage](https://liyanyi-kiven.github.io/Yanyi-Li.github.io/
 
 ## Profile
 
-My research focuses on plant protein glycosylation and other post-translational modifications, particularly their potential roles in plant stress responses. My work combines evidence curation, bioinformatics, protein structure analysis and computational modeling, with rice as a primary research system and Arabidopsis as a comparative system.
+I study plant protein glycosylation and other post-translational modifications, particularly how they affect plant responses to environmental stress. I use literature analysis, protein structure comparison and computational modelling.
 
 ## Education
 
@@ -85,35 +85,21 @@ Granted to Zhengzhou University. Google Patents reports that all three grants la
 
 ## Research interests
 
-- Plant protein glycosylation and other post-translational modifications.
-- O-glycosylation prediction under limited labelled data and cross-species generalization.
-- Plant stress responses and integration of stress-related datasets.
-- Protein structural bioinformatics and cross-species structural similarity search.
-- Protein–protein interaction analysis and evidence-grounded scientific knowledge systems.
+- Plant protein glycosylation and post-translational modifications.
+- Computational approaches to protein modification.
+- Plant responses to environmental stress.
+- Structural bioinformatics and cross-species structure comparison.
+- Protein interfaces and molecular dynamics.
 
-## Selected research projects
+## Public research projects
 
-- **PlantGlycoDB:** Plant protein glycosylation database under development, with sequence search, 3D structure visualization, PPI network analysis and protein comparison.
-- **PlantGlyco Evidence RAG:** Evidence-grounded retrieval and question-answering system for plant glycosylation literature (in development).
 - **Rice & Crop Research Resource Catalogue:** Public catalogue of 532 datasets, databases, tools and platform resources.
 - **PyMOL Interface Figure:** publication-figure framework with 12 style presets, seven geometry-based interaction classes, independent chemical-bond auditing, 40 unit tests and PNG/TIFF/PDF/SVG export.
 - **plant2human:** Adapted workflow for cross-species protein structural similarity search, based on an upstream open-source project.
 - **PubMed AI:** Literature retrieval and AI-assisted abstract screening workflow.
-- **Plant GH–glycopeptide docking screen:** Private archive of 2,152 ZDOCK runs across 430 plant GH structures, including holo/apo comparisons.
-- **LFNG glycosyltransferase engineering:** Computational mutation prioritization to explore altered glycan-substrate recognition while retaining enzymatic activity.
-
-## Working doctoral research theme
-
-Computational discovery and experimental validation of plant protein glycosylation-mediated stress-resistance mechanisms, using rice and Arabidopsis. This is a working research title, not a finalized dissertation title.
-
-## Research systems & data scale
-
-- **PlantGlycoDB:** repository snapshot includes 30,926 protein records, 31,601 evidence records, 20,193 3D structure files and 21,541 PPI network records.
-- **Rice & Crop Research Resource Catalogue:** 532 entries: 454 datasets, 55 databases, 21 tools and 2 platforms/standards.
-
 ## Methods & technical interests
 
-Literature retrieval and evidence curation; biological data organization; protein sequence and structure comparison; structural similarity search; Foldseek structural similarity search; AlphaFold 3 structure prediction; residue-level WRKY-complex interface analysis; PyMOL visualization; ZDOCK glycopeptide docking; molecular dynamics; SQL and vector/graph/tree retrieval; reproducible Python workflows.
+Literature searches and evidence review; protein sequence and structure comparison; Foldseek; AlphaFold 3; PyMOL; protein interaction analysis; molecular dynamics; scientific visualization and reproducible Python workflows.
 
 ## Publications
 

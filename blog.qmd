@@ -4,16 +4,15 @@ title: "Research Blog"
 
 # Research notes, methods & ideas
 
-A research notebook on plant protein glycosylation, plant stress biology, structural bioinformatics, protein engineering, computational workflows and AI-assisted research.
+Notes on plant protein glycosylation, plant stress biology, structural bioinformatics and scientific visualization.
 
 ## Research topics
 
 - Plant protein glycosylation and O-glycosylation
 - Plant stress biology and post-translational regulation
 - Protein structural bioinformatics and cross-species similarity search
-- Protein–protein interaction and glycopeptide docking
-- Glycosyltransferase engineering and glycan recognition
-- Biological data resources and evidence-grounded knowledge systems
+- Protein–protein interactions and molecular visualization
+- Public biological data resources
 - Reproducible computational workflows and AI for science
 
 Articles are added after their scientific details and references have been checked. The blog distinguishes published results from computational predictions, ongoing work and personal hypotheses.

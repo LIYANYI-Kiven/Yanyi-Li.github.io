@@ -18,17 +18,14 @@ Supervisors: Professor Jiayang Li and Professor Xilong Li
 
 ## Research profile
 
-Plant protein glycosylation and other post-translational modifications; O-glycosylation prediction under limited data; plant stress responses; protein structural bioinformatics; cross-species structural similarity search; protein–protein interactions; glycopeptide docking; glycosyltransferase engineering; biological data resources; evidence-grounded knowledge systems.
+I study plant protein glycosylation and other post-translational modifications, particularly how they affect plant responses to environmental stress. I use literature analysis, protein structure comparison and computational modelling.
 
-研究兴趣包括植物蛋白质糖基化及其他翻译后修饰、小样本 O-糖基化预测、植物逆境响应、蛋白质结构生物信息学、跨物种结构相似性搜索、蛋白质互作、糖肽分子对接、糖基转移酶工程、生物学数据资源与证据型知识系统。
+我研究植物蛋白质糖基化及其他翻译后修饰，关注这些修饰如何影响植物对环境胁迫的响应。常用方法包括文献分析、蛋白质结构比较和计算建模。
 
-## Selected research systems
+## Public software and resources
 
 | Project | Description | Status |
 |---|---|---|
-| PlantGlycoDB | 30,926 protein records, 31,601 evidence records, 20,193 structures and 21,541 PPI network records in the repository snapshot | Private, in development |
-| PlantGlyco Evidence RAG | Entity resolution, SQL lookup, vector/graph/tree retrieval, evidence review and DSH/MCP integration | Private, in development |
-| Plant GH–glycopeptide docking screen | 430 plant GH structures and 2,152 ZDOCK runs against an O-GlcNAc glycopeptide ligand | Private archive |
 | Rice & Crop Research Resource Catalogue | 532 entries: 454 datasets, 55 databases, 21 tools, 2 platforms/standards | Public |
 | PyMOL Interface Figure | Protein-interface visualization with 12 style presets, seven interaction classes, independent bond audits, 40 tests and PNG/TIFF/PDF/SVG export | Public |
 | plant2human | Foldseek-based cross-species structure search workflow adaptation; upstream attribution retained | Public fork |
@@ -114,4 +111,4 @@ Granted to Zhengzhou University. Google Patents reports that all three grants la
 - Academic email: liyanyi25@mails.ucas.ac.cn
 - GitHub: [LIYANYI-Kiven](https://github.com/LIYANYI-Kiven)
 
-This portfolio distinguishes ongoing projects, community forks, public resources, and verified scholarly outputs. Publications are listed only after author identity and bibliographic details have been checked.
+This portfolio lists public software and data resources. Community forks are attributed to their original authors.

@@ -4,16 +4,13 @@ Welcome to my research notebook. I am Li Yanyi, a Ph.D. candidate in Genetics at
 
 ## Research interests
 
-My main research interest is plant protein glycosylation and its potential contribution to plant stress responses. I work on the organization and verification of glycosylation evidence, computational prediction of modification sites, integration of stress-related datasets, and protein structure-based analysis. Rice is my primary research system; Arabidopsis and other plant species provide comparative contexts.
+I study plant protein glycosylation and other post-translational modifications, particularly how they affect plant responses to environmental stress. I use literature analysis, protein structure comparison and computational modelling.
 
-Related computational interests include cross-species structural similarity search, protein–protein interaction interfaces, glycopeptide docking, glycosyltransferase engineering, biological data resources and evidence-grounded retrieval systems.
+Related interests include structural similarity search, protein–protein interaction interfaces and molecular visualization.
 
-## Research projects and tools
+## Public research resources and tools
 
-- **PlantGlycoDB:** an in-development plant protein glycosylation resource with sequence search, structure visualization, interaction-network analysis and protein comparison.
-- **PlantGlyco Evidence RAG:** an in-development evidence retrieval and question-answering system for plant glycosylation literature.
 - **Rice & crop research resources:** a public catalogue of datasets, databases, tools and platforms.
-- **Structural workflows:** cross-species Foldseek searches, protein-interface analysis and glycopeptide docking.
 - **Open tools:** PyMOL Interface Figure and PubMed AI.
 
 ## What I write about

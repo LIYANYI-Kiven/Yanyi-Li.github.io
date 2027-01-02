@@ -218,7 +218,7 @@
 }
 @container(max-width:620px){
   .fp-filter{display:grid;grid-template-columns:1fr;gap:0;padding:6px 10px 0}
-  .fp-groups{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:2px}
+  .fp-groups{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2px}
   .fp-groups small{display:none}
   .fp-groups button{font-size:12px;padding:3px 1px}
   .fp-link{justify-self:end;font-size:12px;gap:6px;min-height:36px}
@@ -256,4 +256,16 @@
   .fp-link input{opacity:1;width:auto;height:auto;position:static}
   .fp-link span{display:none}
   .fp-strip,.fp-sample{forced-color-adjust:none}
+}
+
+/* Two rows of four original swatches; retain the existing two-column phones. */
+@container(min-width:731px){
+  .fp-chips.fp-octet{grid-template-columns:repeat(4,minmax(0,1fr))}
+  .fp-chips.fp-octet button{grid-template-columns:clamp(36px,8cqw,100px) 1fr}
+}
+@container(max-width:730px) and (min-width:521px){
+  .fp-chips.fp-octet{grid-template-columns:repeat(4,minmax(0,1fr));padding:14px;gap:10px}
+  .fp-chips.fp-octet button{display:flex;flex-direction:column;align-items:start;gap:3px;padding:0}
+  .fp-chips.fp-octet .fp-sample{width:100%;min-height:26px}
+  .fp-chips.fp-octet .fp-role{align-self:start}
 }

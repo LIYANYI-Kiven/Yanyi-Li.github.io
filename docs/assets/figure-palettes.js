@@ -44,10 +44,11 @@
   const ring = icon('<circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 0 0 18Z" fill="currentColor"/>');
 
   // The same static, self-contained SVG is shown on screen and saved to disk.
-  function draw(view, inks, name) {
+  function draw(view, inks, name, octet) {
     name=name.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('\"','&quot;');
     const [fixed, mutable, masked, bond, note, tint, blue, mid, pale, pocket] = inks;
-    const series = [blue, fixed, mutable, masked, bond];
+    const eight = octet && view !== 0;
+    const series = eight ? octet : [blue, fixed, mutable, masked, bond];
     const txt = (x,y,s,anchor='middle',size=15) =>
       '<text x="'+x+'" y="'+y+'" fill="'+note+'" font-family="Arial, sans-serif" font-size="'+size+'" text-anchor="'+anchor+'">'+s+'</text>';
     const line = (x,y,a,b,color,width=1,more='') =>
@@ -109,6 +110,41 @@
       [140,105,104,78,57,42,29],[158,142,122,124,95,75,62],
       [77,91,98,138,119,145,151],[122,113,72,56,83,104,98]
     ];
+    // Keep all eight categories in source order. Fine outlines separate very light inks on white.
+    function octetChart(s) {
+      const values = [
+        [26,34,28,37,32,27,36],[45,53,46,52,54,42,48],
+        [61,71,66,63,76,60,69],[83,90,78,86,94,82,88],
+        [106,102,95,110,105,98,116],[121,129,111,123,125,117,132],
+        [143,149,136,146,139,132,151],[162,155,159,166,153,158,172]
+      ];
+      if(view===1){
+        const x=i=>78+82*i;
+        for(let j=0;j<7;j++)s+=txt(x(j),203,j);
+        values.forEach((pts,k)=>{
+          const path=pts.map((y,j)=>x(j)+','+y).join(' ');
+          const start='<polyline points="'+path+'" fill="none" stroke-linejoin="round" stroke-linecap="round" ';
+          s+=start+'stroke="'+note+'" stroke-opacity=".43" stroke-width="5"/>'+
+             start+'stroke="'+series[k]+'" stroke-width="3.6"/>';
+          pts.forEach((y,j)=>{s+=octetKey(k,x(j),y,4)});
+        });
+      }else{
+        for(let j=0;j<4;j++){
+          const x=127+130*j;
+          series.forEach((color,k)=>{
+            const y=values[k][2*j];
+            s+='<rect x="'+(x-55+k*14)+'" y="'+y+'" width="12" height="'+(181-y)+'" fill="'+color+'" stroke="'+note+'" stroke-opacity=".38" stroke-width="0.8" rx="1"/>';
+          });
+          s+=txt(x,203,'ABCD'[j]);
+        }
+      }
+      return s;
+    }
+    function octetKey(k,x,y,r){
+      const ink=' fill="'+series[k]+'" stroke="'+note+'" stroke-width=".9" stroke-opacity=".55"/>';
+      return view===1 ? '<circle cx="'+x+'" cy="'+y+'" r="'+r+'"'+ink :
+        '<rect x="'+(x-r)+'" y="'+(y-r)+'" width="'+2*r+'" height="'+2*r+'"'+ink;
+    }
     function chart() {
       let s='<rect x="62" y="17" width="522" height="164" fill="'+tint+'" fill-opacity=".42"/>';
       for(let i=0;i<5;i++) {
@@ -116,6 +152,7 @@
         s+=line(62,y,584,y,note,1,'stroke-opacity=".17"')+txt(49,y+5,(1-i*.25).toFixed(2),'end',14);
       }
       s+=line(62,17,62,181,note,1.4)+line(62,181,584,181,note,1.4);
+      if(eight)return octetChart(s);
       if(view===1) {
         const x=i=>78+i*82;
         for(let j=0;j<7;j++)s+=txt(x(j),203,j);
@@ -138,8 +175,13 @@
     let art=view===0?proteinSketch()+molecule(0)+molecule(2):chart();
     let legend='';
     const names=view===0?(cn?['蛋白质','固定部分','可变部分','遮蔽部分','显露的键']:['Protein','Fixed','Mutable','Masked','Revealed bond']):
-      Array.from('ABCDE',s=>tr('系列 ','Series ')+s);
+      eight ? Array.from('ABCDEFGH') : Array.from('ABCDE',s=>tr('系列 ','Series ')+s);
     names.forEach((n,i)=>{
+      if(eight){
+        const x=39+76*i;
+        legend+=octetKey(i,x,244,6.5)+txt(x+13,249,n,'start',15);
+        return;
+      }
       const x=[24,139,238,352,465][i];
       if(view===0) legend+=i===0 ?
         [blue,mid,pale].map((c,j)=>'<rect x="'+(14+8*j)+'" y="237" width="8" height="14" fill="'+c+'"/>').join(''):
@@ -156,6 +198,9 @@
   }
 
   function insight(p,view) {
+    if(p.octet) return view===0 ?
+      tr('下方按原图顺序列出八色，标签注明各色的结构用途。','The eight swatches follow the source order and identify their structural roles.') :
+      tr('图例 A–H 与原图八色一一对应。','Series A–H follow the original eight colors from left to right.');
     const suggestions={
       'cns-cell-reef':tr('松绿标示固定骨架，珊瑚橙标示可变区域。','Sea green marks the fixed scaffold; coral picks out the mutable region.'),
       'cns-cell-iris':tr('用青瓷色标记骨架，紫红色强调新显露的键。','Use turquoise for the scaffold and mulberry for the revealed bonds.'),
@@ -177,13 +222,15 @@
     const all=collections.flatMap(([heading,rows],group)=>rows.map(([id,name,reference])=>{
       const style=getComputedStyle(document.querySelector('[data-swatch="'+id+'"]'));
       const ink=fields.map(key=>style.getPropertyValue('--fig-'+key).trim().toUpperCase());
+      const octet=id.startsWith('oct-') ? Array.from({length:8},(_,i)=>
+        style.getPropertyValue('--o'+(i+1)).trim().toUpperCase()) : null;
       const journal=id.startsWith('cns-')?reference:'';
       const title=journal?journal+' · '+name:name;
-      return {id,name,reference,journal,title,ink,group,heading};
+      return {id,name,reference,journal,title,ink,octet,group,heading};
     }));
     const byId=id=>all.find(p=>p.id===id);
     const plotOrder=[6,0,1,2,3];
-    const strip=ink=>'<span class="fp-strip" aria-hidden="true">'+plotOrder.map(k=>'<i style="background:'+ink[k]+'"></i>').join('')+'</span>';
+    const strip=({ink,octet})=>'<span class="fp-strip" aria-hidden="true">'+(octet||plotOrder.map(k=>ink[k])).map(c=>'<i style="background:'+c+'"></i>').join('')+'</span>';
     const subjects=tr('配色分类','Palette families');
     const linkedText=tr('三图同色','Link figures');
     host.innerHTML=
@@ -193,7 +240,7 @@
         '<label class="fp-link"><input type="checkbox" checked><span aria-hidden="true"></span>'+linkedText+'</label></div>'+
       '<div class="fp-top"><div class="fp-sets" role="group" aria-label="'+tr('选择配色','Select a palette')+'">'+
         all.map(p=>'<button type="button" data-set="'+p.id+'" aria-pressed="false" aria-label="'+p.title.replaceAll('&','&amp;')+'" hidden>'+
-          strip(p.ink)+'<span class="fp-name">'+(p.reference?'<small>'+p.reference+'</small>':'')+p.name+'</span>'+tick+'</button>').join('')+'</div>'+
+          strip(p)+'<span class="fp-name">'+(p.reference?'<small>'+p.reference+'</small>':'')+p.name+'</span>'+tick+'</button>').join('')+'</div>'+
       '<div class="fp-preview"><div class="fp-toolbar">'+
         '<div class="fp-views" role="group" aria-label="'+tr('图表示例','Figure type')+'">'+
         views.map((s,i)=>'<button type="button" data-view="'+i+'" aria-pressed="false"><span>'+s+'</span><small></small></button>').join('')+'</div>'+
@@ -249,7 +296,13 @@
       }
     };
     function code() {
-      const arr=palettes[view].ink;
+      const {ink:arr,octet}=palettes[view];
+      if(octet){
+        const values=octet.map(c=>'"'+c+'"').join(', ');
+        if(format.value==='python')return 'colors = ['+values+']';
+        if(format.value==='r')return 'colors <- c('+values+')';
+        return octet.join(', ');
+      }
       const entries=ids=>ids.map(k=>'"'+arr[k]+'"').join(', ');
       if(view!==0){
         const series=entries(plotOrder);
@@ -271,7 +324,7 @@
     }
     const fileTypes=['molecule','lines','bars'];
     function paint() {
-      const {id,title,ink}=palettes[view],svg=draw(view,ink,title);
+      const {id,title,ink,octet}=palettes[view],svg=draw(view,ink,title,octet);
       find('canvas').innerHTML=svg;
       if(blobUrl) URL.revokeObjectURL(blobUrl);
       blobUrl=URL.createObjectURL(new Blob([svg],{type:'image/svg+xml;charset=utf-8'}));
@@ -297,20 +350,24 @@
         btn.setAttribute('aria-pressed',String(i===view));
         btn.querySelector('small').textContent=current.name;
         btn.setAttribute('aria-label',views[i]+' · '+current.title);
-        btn.style.setProperty('--track','linear-gradient(to right,'+plotOrder.map((k,j)=>current.ink[k]+' '+20*j+'% '+(j+1)*20+'%').join(',')+')');
+        const colors=current.octet||plotOrder.map(k=>current.ink[k]);
+        const step=100/colors.length;
+        btn.style.setProperty('--track','linear-gradient(to right,'+colors.map((c,j)=>c+' '+step*j+'% '+(j+1)*step+'%').join(',')+')');
       });
       find('title').textContent=title;
       const hint=insight(p,view);
       find('description').textContent=hint;
-      const indexes=view===0?order:plotOrder;
-      find('chips').innerHTML=indexes.map((i,j)=>{
-        const c=ink[i], role=view===0?roles[i]:tr('系列 ','Series ')+'ABCDE'[j];
+      const colors=p.octet || (view===0?order:plotOrder).map(k=>ink[k]);
+      const labels=p.octet ? [...roles.slice(0,6), ...tr('蛋白 1,蛋白 2,蛋白 3,口袋','Protein 1,Protein 2,Protein 3,Pocket').split(',')] : roles;
+      find('chips').classList.toggle('fp-octet',!!p.octet);
+      find('chips').innerHTML=colors.map((c,j)=>{
+        const role=view===0 ? labels[p.octet?ink.indexOf(c):order[j]] : tr('系列 ','Series ')+'ABCDEFGH'[j];
         const label=tr('复制','Copy')+' '+role+' '+c;
         return '<button type="button" data-hex="'+c+'" title="'+label+'" aria-label="'+label+'">'+
           '<span class="fp-sample" style="background:'+c+'"></span>'+
           '<span class="fp-role">'+role+'</span><span class="fp-value">'+c+copy+'</span></button>';
       }).join('');
-      find('copy').innerHTML=copy+tr('复制 '+indexes.length+' 色','Copy '+indexes.length+' colors');
+      find('copy').innerHTML=copy+tr('复制 '+colors.length+' 色','Copy '+colors.length+' colors');
       paint();refreshTheme();
     }
     function choose(p) {

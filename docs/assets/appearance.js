@@ -53,14 +53,23 @@
     ['cns-science-orbit', label('墨蓝焰橙', 'Orbit'), 'Science'],
     ['cns-science-pulse', label('湖蓝莓红', 'Pulse'), 'Science']
   ];
+  const octets = [
+    ['oct-sea', label('海洋清风', 'Sea Breeze')],
+    ['oct-dusk', label('粉彩紫霞', 'Pastel Dusk')],
+    ['oct-forest', label('热带森林', 'Rainforest')],
+    ['oct-dawn', label('林滩晓色', 'Forest Dawn')],
+    ['oct-tide', label('晨海朝曦', 'Morning Tide')],
+    ['oct-autumn', label('秋涧流金', 'Autumn Gold')]
+  ];
   const collections = [
+    [label('科研八色', 'Octets'), octets],
     [label('自然色谱', 'Nature'), landscapes],
     [label('期刊灵感', 'Journals'), journals],
     [label('论文配色', 'Figures'), figures],
     ['CNS', cns],
     [label('经典配色', 'Classics'), originals]
   ];
-  const palettes = [...originals, ...landscapes, ...journals, ...figures, ...cns];
+  const palettes = [...originals, ...landscapes, ...journals, ...figures, ...cns, ...octets];
   const storageKeys = { mode:'ly-theme', palette:'ly-palette' };
   const read = (key, options) => {
     try {

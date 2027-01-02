@@ -621,3 +621,96 @@ main{max-width:1160px;margin:auto;padding:38px 30px 80px}.hero{min-height:490px;
   #appearance-panel .palette-options label>span{font-size:11px}
   #appearance-panel .palette-options i{width:20px}
 }
+
+
+/* Research octets. Left-to-right sRGB values from the six supplied HEX strips.
+   The menu, website, printable figures and text exports read the same tokens. */
+:root[data-palette=oct-sea],[data-swatch=oct-sea]{
+  --o1:#BFDFD2;--o2:#53999D;--o3:#4098AC;--o4:#7CC0CE;--o5:#DCC992;--o6:#ECB66B;--o7:#EC9E59;--o8:#EC8E5A;
+  --pigment:var(--o3);--spark:var(--o8);--cool:var(--o1);--warm:var(--o5);
+  --fig-blue:var(--o3);--fig-mid:var(--o2);--fig-pale:var(--o4);--fig-pocket:var(--o1);--fig-fixed:var(--o6);--fig-mutable:var(--o8);--fig-masked:var(--o5);--fig-bond:var(--o7);
+  --paper-light:#F6FBF9;--paper-dark:#101C1F;--link-light:#245762;--link-dark:#DDEEE7;--pigment-text:#000;
+}
+:root[data-palette=oct-dusk],[data-swatch=oct-dusk]{
+  --o1:#B6B3D6;--o2:#D0CCE5;--o3:#D5D3DF;--o4:#D6D1D1;--o5:#F7DFD7;--o6:#F6B3A0;--o7:#F1837B;--o8:#EB687B;
+  --pigment:var(--o1);--spark:var(--o8);--cool:var(--o2);--warm:var(--o5);
+  --fig-blue:var(--o1);--fig-mid:var(--o2);--fig-pale:var(--o3);--fig-pocket:var(--o5);--fig-fixed:var(--o8);--fig-mutable:var(--o7);--fig-masked:var(--o4);--fig-bond:var(--o6);
+  --paper-light:#F8F8FB;--paper-dark:#202025;--link-light:#68667A;--link-dark:#E6E4F1;--pigment-text:#000;
+}
+:root[data-palette=oct-forest],[data-swatch=oct-forest]{
+  --o1:#264A56;--o2:#407A7F;--o3:#248D82;--o4:#60AA84;--o5:#B4B87F;--o6:#EABC6B;--o7:#F1A464;--o8:#E56D4E;
+  --pigment:var(--o1);--spark:var(--o8);--cool:var(--o4);--warm:var(--o6);
+  --fig-blue:var(--o1);--fig-mid:var(--o2);--fig-pale:var(--o4);--fig-pocket:var(--o6);--fig-fixed:var(--o3);--fig-mutable:var(--o8);--fig-masked:var(--o5);--fig-bond:var(--o7);
+  --paper-light:#E9F3EE;--paper-dark:#0C1113;--link-light:#264A56;--link-dark:#ABD2BE;--pigment-text:#fff;
+}
+:root[data-palette=oct-dawn],[data-swatch=oct-dawn]{
+  --o1:#387FB6;--o2:#B33647;--o3:#DB7268;--o4:#D7EBCE;--o5:#F8EFB5;--o6:#D9D5B6;--o7:#C9CDD0;--o8:#E0F4FB;
+  --pigment:var(--o1);--spark:var(--o2);--cool:var(--o8);--warm:var(--o5);
+  --fig-blue:var(--o1);--fig-mid:var(--o7);--fig-pale:var(--o8);--fig-pocket:var(--o4);--fig-fixed:var(--o2);--fig-mutable:var(--o3);--fig-masked:var(--o6);--fig-bond:var(--o5);
+  --paper-light:#FBFDFE;--paper-dark:#0F1920;--link-light:#204868;--link-dark:#EFF9FD;--pigment-text:#000;
+}
+:root[data-palette=oct-tide],[data-swatch=oct-tide]{
+  --o1:#05357D;--o2:#166CAE;--o3:#3EAAD0;--o4:#9CCEE7;--o5:#F4F9FF;--o6:#F6D353;--o7:#FFAA2C;--o8:#F78B15;
+  --pigment:var(--o1);--spark:var(--o8);--cool:var(--o4);--warm:var(--o7);
+  --fig-blue:var(--o1);--fig-mid:var(--o2);--fig-pale:var(--o3);--fig-pocket:var(--o5);--fig-fixed:var(--o7);--fig-mutable:var(--o8);--fig-masked:var(--o4);--fig-bond:var(--o6);
+  --paper-light:#F1F8FC;--paper-dark:#080E18;--link-light:#05357D;--link-dark:#CBE5F2;--pigment-text:#fff;
+}
+:root[data-palette=oct-autumn],[data-swatch=oct-autumn]{
+  --o1:#C72D47;--o2:#EE8A49;--o3:#F9B565;--o4:#F9D286;--o5:#EDE29F;--o6:#B4CDA5;--o7:#6FBDB9;--o8:#346C9A;
+  --pigment:var(--o1);--spark:var(--o8);--cool:var(--o7);--warm:var(--o2);
+  --fig-blue:var(--o8);--fig-mid:var(--o7);--fig-pale:var(--o6);--fig-pocket:var(--o5);--fig-fixed:var(--o1);--fig-mutable:var(--o2);--fig-masked:var(--o4);--fig-bond:var(--o3);
+  --paper-light:#EBF6F5;--paper-dark:#230D11;--link-light:#711A28;--link-dark:#B3DCDA;--pigment-text:#fff;
+}
+
+:root[data-palette^="oct-"],[data-swatch^="oct-"]{
+  --octet:linear-gradient(to right,
+    var(--o1) 0 12.5%,var(--o2) 12.5% 25%,var(--o3) 25% 37.5%,var(--o4) 37.5% 50%,
+    var(--o5) 50% 62.5%,var(--o6) 62.5% 75%,var(--o7) 75% 87.5%,var(--o8) 87.5% 100%);
+  --fig-note:#252932;--fig-tint:#FFFFFF;
+}
+/* Paper and accent resolve to hex for the address bar and ambient canvas.
+   Tints are confined to the interface, never the original swatches. */
+:root[data-palette^="oct-"]{
+  --indicator:"";--rule:2px;
+  --paper:var(--paper-light);
+  --solid:color-mix(in srgb,var(--cool) 3%,white);
+  --ink:color-mix(in srgb,var(--pigment) 31%,black);
+  --muted:color-mix(in srgb,var(--pigment) 41%,#202020);
+  --accent:var(--link-light);
+  --detail:color-mix(in srgb,var(--spark) 52%,black);
+  --wash:color-mix(in srgb,var(--cool) 56%,white);
+  --bloom:color-mix(in srgb,var(--warm) 48%,white);
+}
+:root[data-theme=dark][data-palette^="oct-"]{
+  --paper:var(--paper-dark);
+  --solid:color-mix(in srgb,var(--pigment) 18%,#101010);
+  --ink:color-mix(in srgb,var(--cool) 12%,white);
+  --muted:color-mix(in srgb,var(--cool) 36%,white);
+  --accent:var(--link-dark);
+  --detail:color-mix(in srgb,var(--spark) 52%,white);
+  --wash:color-mix(in srgb,var(--cool) 24%,var(--paper));
+  --bloom:color-mix(in srgb,var(--warm) 26%,var(--paper));
+}
+/* Use the actual primary chip on the brand mark and main action, including in dark mode. */
+:root[data-palette^="oct-"] :is(.brand-mark,.button.primary){
+  background:var(--pigment);color:var(--pigment-text)
+}
+:root[data-palette^="oct-"] .button.primary:hover{outline:2px solid var(--spark);outline-offset:3px}
+:root[data-palette^="oct-"] .figure-link i{width:44px;height:11px;background:var(--octet)}
+:root[data-palette^="oct-"] .reading-progress{background:var(--octet)}
+:root[data-palette^="oct-"] .portrait-caption:after{
+  display:block;content:"";height:5px;margin-top:8px;border-radius:3px;background:var(--octet)
+}
+#appearance-panel .palette-tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2px}
+#appearance-panel .palette-tabs button{min-height:33px;white-space:nowrap}
+#appearance-panel .palette-tabs button[aria-selected=true]{background:var(--glow);border-radius:7px}
+#appearance-panel .palette-tabs button[aria-selected=true]:after{inset:auto 24% 0}
+#appearance-panel .palette-options label:has([data-swatch^="oct-"])>span{
+  display:grid;grid-template-columns:1fr auto;gap:5px 2px;padding:9px;align-content:center
+}
+#appearance-panel .palette-options i[data-swatch^="oct-"]{
+  grid-column:1/-1;width:100%;height:20px;border-radius:4px;background:var(--octet);forced-color-adjust:none
+}
+@media(max-width:410px){
+  #appearance-panel .palette-options label:has([data-swatch^="oct-"])>span{padding:7px}
+}
